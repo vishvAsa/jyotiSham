@@ -23,3 +23,8 @@ Aryabhatiya Of Aryabhatta Commentary Suryadev Yajan Kripa Shankar Shukla, Sarma 
 
 Aryabhatiya Bhashya Of Gargyakerala Nilakantha Somasutvan Ed. Samabasiva Sastri K. Vol 1 University Of Travancore 101 1930; ed. K. Sāmbaśiva Śāstrī; Trivandrum Sanskrit Series; Government Press; 1930 ([Pramāṇa (`in.astro.siddhanta.early.aryabhatiya!nilakantha`)](https://indike.org/pramana/in.astro.siddhanta.early.aryabhatiya!nilakantha), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
 </details>
+
+<details><summary>परमेश्वरः (भट्टदीपिका) - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Aryabhatiya A Manual Of Astronomy Commentary Bhatadipika Of Paramadishvara Kern H. 1874; ed. Hendrik Kern; E. J. Brill; 1874 ([Pramāṇa (`in.astro.siddhanta.early.aryabhatiya!paramesvara`)](https://indike.org/pramana/in.astro.siddhanta.early.aryabhatiya!paramesvara), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
