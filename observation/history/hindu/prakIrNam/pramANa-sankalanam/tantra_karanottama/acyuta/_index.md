@@ -1,0 +1,10 @@
++++
+title = "+करणोत्तमविवरण"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>करणोत्तमविवरण - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Karanottam With Commentary By Achyuta University Of Kerela Sanskrit Series No 213 Dr. K. Raghavan Pillai; ed. K. Raghavan Pillai; University of Kerala Sanskrit Series; S. V. G. Press; 1964 ([Pramāṇa (`in.astro.kerala.tantra.karanottama!acyuta`)](https://indike.org/pramana/in.astro.kerala.tantra.karanottama!acyuta), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
