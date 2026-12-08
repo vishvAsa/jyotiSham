@@ -5481,7 +5481,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
 \begin{matrix}
 \vspace{2mm}
 \mbox{प्रथमेन}~~~ \dfrac{\mbox{य} + \mbox{र}}{\mbox{२}} = \dfrac{\mbox{इ}^{\text{२}}\mbox{.फ}}{\mbox{भु}}\\
-~~~~~~\dfrac{\mbox{र} - \mbox{य}}{\mbox{२}} = \mbox{को}
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\dfrac{\mbox{र} - \mbox{य}}{\mbox{२}} = \mbox{को}
 \end{matrix} \right\}$
 \vspace{2mm}
 

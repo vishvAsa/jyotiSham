@@ -4783,7 +4783,7 @@ $\dfrac{\hbox{३}}{\hbox{२}}$~। $\dfrac{\hbox{१}}{\hbox{१४}}$~। $\d
 \end{minipage} 
 \begin{minipage}{0.705\textwidth} %
 $	\begin{matrix}
-~~~~{\hbox{१~।~~५~।~१०~।~१०~।~५~।~१}}  \\
+&nbsp;&nbsp;&nbsp;&nbsp;{\hbox{१~।~~५~।~१०~।~१०~।~५~।~१}}  \\
 {\hbox{१~।~५~।~१०~।~१०~।~~५~।~१~~~~\;}} \\
 \overline{{\hbox{१~।~६~।~१५~।~२०~।~१५~।~६~।~१}}} \\	
 \end{matrix} $ \\
@@ -6736,9 +6736,9 @@ $
 
 \hspace{3mm} '${\hbox{च}_ {\hbox{३}}}$' उत्तरक्रमेणाङ्कलेखनं, च $=$ चरणसङ्ख्यामानम्~। चरणाङ्कानां क्रमेण
 	\begin{align*}
-~~~~~{\hbox{योगः}} = {\hbox{यो}_{\text{१}}} &= {\hbox{च}}\left\{  {\hbox{मु}} + {\hbox{आ}} + {\hbox{च}} _{\text{३}}  \left(\dfrac{\hbox{च} - \hbox{१}}{\hbox{२}} \right) \right\}  \\
-~~~~~{\hbox{यो}_{\text{२}}} &= {\hbox{च}}\left\{  {\hbox{मु}} + {\hbox{उ }}+ {\hbox{आ}} +{\hbox{चच} _{\text{१}}}+ {\hbox{च}_{\text{३}}}  \left(\dfrac{\hbox{च} - \hbox{१}}{\hbox{२}} \right) \right\}  \\
-~~~~~{\hbox{यो}_{\text{च}}} &= {\hbox{च}} \left\{  {\hbox{मु}} + {\hbox{उ~च}}   \left(\dfrac{\hbox{च} - \hbox{१}}{\hbox{२}} \right) + {\hbox{च~आ}} +{\hbox{च}^{\text{२}}}~{\hbox{च} _{\text{१}}} \left(\dfrac{\hbox{च} - \hbox{१}}{\hbox{२}} \right)  + {\hbox{चच}} _{\text{३}} \left(\dfrac{\hbox{च} - \hbox{१}}{\hbox{२}} \right)   \right\}
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{\hbox{योगः}} = {\hbox{यो}_{\text{१}}} &= {\hbox{च}}\left\{  {\hbox{मु}} + {\hbox{आ}} + {\hbox{च}} _{\text{३}}  \left(\dfrac{\hbox{च} - \hbox{१}}{\hbox{२}} \right) \right\}  \\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{\hbox{यो}_{\text{२}}} &= {\hbox{च}}\left\{  {\hbox{मु}} + {\hbox{उ }}+ {\hbox{आ}} +{\hbox{चच} _{\text{१}}}+ {\hbox{च}_{\text{३}}}  \left(\dfrac{\hbox{च} - \hbox{१}}{\hbox{२}} \right) \right\}  \\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{\hbox{यो}_{\text{च}}} &= {\hbox{च}} \left\{  {\hbox{मु}} + {\hbox{उ~च}}   \left(\dfrac{\hbox{च} - \hbox{१}}{\hbox{२}} \right) + {\hbox{च~आ}} +{\hbox{च}^{\text{२}}}~{\hbox{च} _{\text{१}}} \left(\dfrac{\hbox{च} - \hbox{१}}{\hbox{२}} \right)  + {\hbox{चच}} _{\text{३}} \left(\dfrac{\hbox{च} - \hbox{१}}{\hbox{२}} \right)   \right\}
 \end{align*}}{\gk आद्युत्तरावभीष्टौ\\
 कल्प्यौ चरणादिसाधनायात्र~।}
 \end{quote}
