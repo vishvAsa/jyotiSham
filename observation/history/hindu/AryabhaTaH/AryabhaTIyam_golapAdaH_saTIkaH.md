@@ -5,10 +5,10 @@ unicode_script = "devanagari"
 
 [[TODO: Proofread]]
 
-\documentclass[11pt, openany]\{book}
-\usepackage[text={4.65in,7.45in}, centering, includefoot]\{geometry}
+\documentclass[11pt, openany]&#123;book}
+\usepackage[text={4.65in,7.45in}, centering, includefoot]&#123;geometry}
 
-\usepackage[table, x11names]\{xcolor}
+\usepackage[table, x11names]&#123;xcolor}
 %\include{alias}
 
 \usepackage{fontspec,realscripts}
@@ -16,23 +16,23 @@ unicode_script = "devanagari"
 
 \setdefaultlanguage{sanskrit}
 \setotherlanguage{english}
-\setmainfont[Scale=1]\{Times New Roman}
-\newfontfamily\regular[Scale=1]\{Times New Roman}
-\defaultfontfeatures[Scale=MatchUppercase]\{Ligatures=TeX} 
-\newfontfamily\sanskritfont[Script=Devanagari]\{Shobhika}
-\newfontfamily\englishfont[Language=English, Script=Latin]\{Linux Libertine O}
-\newfontfamily\ab[Script=Devanagari, Color=purple]\{Shobhika-Bold}
-\newfontfamily\qt[Script=Devanagari, Scale=1, Color=violet]\{Shobhika-Regular}
-\newfontfamily\en[Language=English, Script=Latin]\{Linux Libertine O}
-%\newfontfamily\bqt[Script=Devanagari, Scale=1, Color=brown]\{Shobhika-Regular}
-%\newfontfamily\s[Script=Devanagari, Scale=0.9]\{Shobhika-Regular}
-\newfontfamily\s[Script=Devanagari, Scale=0.9]\{Shobhika-Regular}
-\newcommand{\devanagarinumeral}[1]\{%
+\setmainfont[Scale=1]&#123;Times New Roman}
+\newfontfamily\regular[Scale=1]&#123;Times New Roman}
+\defaultfontfeatures[Scale=MatchUppercase]&#123;Ligatures=TeX} 
+\newfontfamily\sanskritfont[Script=Devanagari]&#123;Shobhika}
+\newfontfamily\englishfont[Language=English, Script=Latin]&#123;Linux Libertine O}
+\newfontfamily\ab[Script=Devanagari, Color=purple]&#123;Shobhika-Bold}
+\newfontfamily\qt[Script=Devanagari, Scale=1, Color=violet]&#123;Shobhika-Regular}
+\newfontfamily\en[Language=English, Script=Latin]&#123;Linux Libertine O}
+%\newfontfamily\bqt[Script=Devanagari, Scale=1, Color=brown]&#123;Shobhika-Regular}
+%\newfontfamily\s[Script=Devanagari, Scale=0.9]&#123;Shobhika-Regular}
+\newfontfamily\s[Script=Devanagari, Scale=0.9]&#123;Shobhika-Regular}
+\newcommand{\devanagarinumeral}[1]&#123;%
 	\devanagaridigits{\number\csname c@#1\endcsname}}
 \usepackage{fancyhdr}
 \pagestyle{fancy}
 \renewcommand{\headrulewidth}{0pt}
-%\newfontfamily\e[Scale=0.8]\{Shobhika-Regular}
+%\newfontfamily\e[Scale=0.8]&#123;Shobhika-Regular}
 \XeTeXgenerateactualtext=1
 \usepackage{enumerate}
 %\pagestyle{plain}
@@ -81,7 +81,7 @@ unicode_script = "devanagari"
 
 \begin{figure}[h!]
    \centering
-  \includegraphics[scale=0.4]\{latex/Capture1.JPG}
+  \includegraphics[scale=0.4]&#123;latex/Capture1.JPG}
 \end{figure}
 
 \begin{center}
@@ -362,8 +362,8 @@ Nampūtiri, Sri N.~Parameśwara Sāstri and Sri V.~Nārāyaṇana Nampūtiri, M.
 
 %\thispagestyle{empty}
 \afterpage{\fancyhead[CE] {आर्यभटीये सभाष्ये }}
-\afterpage{\fancyhead[CO]\{गोलपादः~। }}
-\afterpage{\fancyhead[LE,RO]\{\thepage}}
+\afterpage{\fancyhead[CO]&#123;गोलपादः~। }}
+\afterpage{\fancyhead[LE,RO]&#123;\thepage}}
 \cfoot{}
 
 \newpage
@@ -3415,8 +3415,8 @@ Nampūtiri, Sri N.~Parameśwara Sāstri and Sri V.~Nārāyaṇana Nampūtiri, M.
 	\end{center}
 
 \afterpage{\fancyhead[CE] {}}
-\afterpage{\fancyhead[CO]\{}}
-\afterpage{\fancyhead[LE,RO]\{\thepage}}
+\afterpage{\fancyhead[CO]&#123;}}
+\afterpage{\fancyhead[LE,RO]&#123;\thepage}}
 \cfoot{}
 
 \newpage

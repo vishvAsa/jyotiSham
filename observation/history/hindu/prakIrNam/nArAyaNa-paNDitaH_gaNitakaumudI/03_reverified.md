@@ -5,22 +5,22 @@ unicode_script = "devanagari"
 
 [[TODO: Proofread]]
 
-\documentclass[11pt, openany]\{book}
-\usepackage[text={4.65in,7.45in}, centering, includefoot]\{geometry}
-\usepackage[table, x11names]\{xcolor}
+\documentclass[11pt, openany]&#123;book}
+\usepackage[text={4.65in,7.45in}, centering, includefoot]&#123;geometry}
+\usepackage[table, x11names]&#123;xcolor}
 \usepackage{fontspec,realscripts}
 \usepackage{polyglossia}
 \setdefaultlanguage{sanskrit}
 \setotherlanguage{english}
-\setmainfont[Scale=1]\{Shobhika}
-\newfontfamily\s[Script=Devanagari, Scale=0.9]\{Shobhika}
+\setmainfont[Scale=1]&#123;Shobhika}
+\newfontfamily\s[Script=Devanagari, Scale=0.9]&#123;Shobhika}
 \newfontfamily\regular{Linux Libertine O}
-\newfontfamily\en[Language=English, Script=Latin]\{Linux Libertine O}
-\newfontfamily\ab[Script=Devanagari, Color=purple]\{Shobhika-Bold}
-\newfontfamily\qt[Script=Devanagari, Scale=1, Color=violet]\{Shobhika-Regular}
-\newcommand{\devanagarinumeral}[1]\{%
+\newfontfamily\en[Language=English, Script=Latin]&#123;Linux Libertine O}
+\newfontfamily\ab[Script=Devanagari, Color=purple]&#123;Shobhika-Bold}
+\newfontfamily\qt[Script=Devanagari, Scale=1, Color=violet]&#123;Shobhika-Regular}
+\newcommand{\devanagarinumeral}[1]&#123;%
 	\devanagaridigits{\number \csname c@#1\endcsname}} % for devanagari page numbers
-%\usepackage[Devanagari, Latin]\{ucharclasses}
+%\usepackage[Devanagari, Latin]&#123;ucharclasses}
 %\setTransitionTo{Devanagari}{\s}
 %\setTransitionFrom{Devanagari}{\regular}
 \XeTeXgenerateactualtext=1 % for searchable pdf
@@ -43,7 +43,7 @@ unicode_script = "devanagari"
 \usepackage{footnote}
 \usepackage{perpage}
 \MakePerPage{footnote}
-%\usepackage[para]\{footmisc}
+%\usepackage[para]&#123;footmisc}
 %\usepackage{dblfnote}
 \usepackage{xspace}
 \usepackage{array}

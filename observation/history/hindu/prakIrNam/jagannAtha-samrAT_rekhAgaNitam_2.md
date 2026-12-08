@@ -6,23 +6,23 @@ unicode_script = "devanagari"
 [[TODO: Proofread]]
 
 %Default Sanskrit,  No auto transition, \en font for english, so italics displayed.
-\documentclass[11pt, openany]\{book}
-\usepackage[text={4.65in,7.45in}, centering, includefoot]\{geometry}
-\usepackage[table, x11names]\{xcolor}
+\documentclass[11pt, openany]&#123;book}
+\usepackage[text={4.65in,7.45in}, centering, includefoot]&#123;geometry}
+\usepackage[table, x11names]&#123;xcolor}
 \usepackage{fontspec,realscripts}
 \usepackage{wrapfig}
 \usepackage{polyglossia}
 \setdefaultlanguage{sanskrit}
 \setotherlanguage{english}
-\setmainfont[Scale=0.9]\{Shobhika}
-\newfontfamily\s[Script=Devanagari, Scale=0.9]\{Shobhika}
+\setmainfont[Scale=0.9]&#123;Shobhika}
+\newfontfamily\s[Script=Devanagari, Scale=0.9]&#123;Shobhika}
 \newfontfamily\regular{Linux Libertine O}
-\newfontfamily\en[Language=English, Script=Latin]\{Linux Libertine O}
-\newfontfamily\ab[Script=Devanagari, Color=purple]\{Shobhika-Bold}
-\newfontfamily\qt[Script=Devanagari, Scale=0.9, Color=violet]\{Shobhika-Regular}
-\newcommand{\devanagarinumeral}[1]\{%
+\newfontfamily\en[Language=English, Script=Latin]&#123;Linux Libertine O}
+\newfontfamily\ab[Script=Devanagari, Color=purple]&#123;Shobhika-Bold}
+\newfontfamily\qt[Script=Devanagari, Scale=0.9, Color=violet]&#123;Shobhika-Regular}
+\newcommand{\devanagarinumeral}[1]&#123;%
 	\devanagaridigits{\number \csname c@#1\endcsname}} % for devanagari page numbers
-%\usepackage[Devanagari, Latin]\{ucharclasses}
+%\usepackage[Devanagari, Latin]&#123;ucharclasses}
 %\setTransitionTo{Devanagari}{\s}
 %\setTransitionFrom{Devanagari}{\regular}
 \XeTeXgenerateactualtext=1 % for searchable pdf
@@ -42,7 +42,7 @@ unicode_script = "devanagari"
 \usepackage{footnote}
 \usepackage{perpage}
 \MakePerPage{footnote}
-\usepackage[para]\{footmisc}
+\usepackage[para]&#123;footmisc}
 \makeatletter
 \def\blfootnote{\gdef\@thefnmark{}\@footnotetext}
 \makeatother
@@ -123,7 +123,7 @@ Price 9 Rupees.\\
 \vspace*{2in}
 \begin{quote}
 
-\centerline{\includegraphics[scale=0.8]\{Images/rg-1.png}}
+\centerline{\includegraphics[scale=0.8]&#123;Images/rg-1.png}}
 
 \end{quote}
 
@@ -227,7 +227,7 @@ AHMEDĀBĀD, & &  \hspace{1.5in} \textbf{K. P. TRIVEDI }\\
 \begin{center}
 \begin{tabular}{p{1.5in} l | p{1.5in} l}
 & ~पृष्ठ.& & ~पृष्ठ.\\
-\hyperref[ch7]\{\textbf{सप्तमोऽध्यायः}} & \textbf{१---२७} & ~~षड्विंशतितमक्षेत्रम् & १८---९\\
+\hyperref[ch7]&#123;\textbf{सप्तमोऽध्यायः}} & \textbf{१---२७} & ~~षड्विंशतितमक्षेत्रम् & १८---९\\
 ~~परिभाषा & १---२ & ~~सप्तविंशतितमक्षेत्रम् & १९\\
 ~~प्रथमक्षेत्रम् & २---३ & ~~अष्टाविंशतितमक्षेत्रम् & २०---१\\
 ~~द्वितीयक्षेत्रम् & ३---४ & ~~~~प्रकारान्तरम् & ~,,\\
@@ -259,7 +259,7 @@ AHMEDĀBĀD, & &  \hspace{1.5in} \textbf{K. P. TRIVEDI }\\
 \end{tabular}
 \end{center}
 \thispagestyle{empty}
-\afterpage{\fancyhead[CE,CO]\{\thepage}}
+\afterpage{\fancyhead[CE,CO]&#123;\thepage}}
 \cfoot{}
 \newpage
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -283,14 +283,14 @@ AHMEDĀBĀD, & &  \hspace{1.5in} \textbf{K. P. TRIVEDI }\\
 ~~पञ्चविंशतितमक्षेत्रम् & ~,, & ~~एकोनत्रिंशत्तमक्षेत्रम् & ~,,\\
 ~~षड्विंशतितमक्षेत्रम् & ४३ & ~~त्रिंशत्तमक्षेत्रम् & ५६\\
 ~~सप्तविंशतितमक्षेत्रम् & ~,, & ~~एकत्रिंशत्तमक्षेत्रम् & ~,,\\
-\hyperref[ch9]\{\textbf{नवमोऽध्यायः}} &\textbf{४४---६०} & ~~द्वात्रिंशत्तमक्षेत्रम् & ~,,\\
+\hyperref[ch9]&#123;\textbf{नवमोऽध्यायः}} &\textbf{४४---६०} & ~~द्वात्रिंशत्तमक्षेत्रम् & ~,,\\
 ~~प्रथमक्षेत्रम् & ४४ & ~~त्रयस्त्रिंशत्तमक्षेत्रम् & ५६---७\\
 ~~द्वितीयक्षेत्रम् & ~,, & ~~चतुस्त्रिंशत्तमक्षेत्रम् & ५७\\
 ~~तृतीयक्षेत्रम् & ४४---५ & ~~पञ्चत्रिंशत्तमक्षेत्रम् & ~,,\\
 ~~चतुर्थक्षेत्रम् & ४५ & ~~षट्त्रिंशत्तमक्षेत्रम् & ५७---८\\
 ~~पञ्चमक्षेत्रम् & ४५---६ & ~~सप्तत्रिंशत्तमक्षेत्रम् & ५८\\
 ~~षष्ठक्षेत्रम् & ४६ & ~~अष्टात्रिंशत्तमक्षेत्रम् & ५९---६०\\
-~~सप्तमक्षेत्रम् & ~,, & \hyperref[ch10]\{\textbf{दशमोऽध्यायः}} & \textbf{६१---१२६}\\
+~~सप्तमक्षेत्रम् & ~,, & \hyperref[ch10]&#123;\textbf{दशमोऽध्यायः}} & \textbf{६१---१२६}\\
 ~~अष्टमक्षेत्रम् & ४६---७ & ~~परिभाषा & ६१\\
 ~~नवमक्षेत्रम् & ४७ & ~~प्रथमक्षेत्रम् & ६१---२\\
 ~~दशमक्षेत्रम् & ४७---८ & ~~~~प्रकारान्तरम् & ६२---३\\
@@ -392,7 +392,7 @@ AHMEDĀBĀD, & &  \hspace{1.5in} \textbf{K. P. TRIVEDI }\\
 ~~त्रयोविंशतितमक्षेत्रम् & १४०---२ & ~~त्रयोदशक्षेत्रम् & १७७---८\\
 ~~चतुर्विंशतितमक्षेत्रम् & १४२---३ & ~~चतुर्दशक्षेत्रम् & १७८---८१\\
 ~~पञ्चविंशतितमक्षेत्रम् & १४३---४ & ~~पञ्चदशक्षेत्रम् & १८१---२\\
-~~षड्विंशतितमक्षेत्रम् & १४४---५ & \hyperref[ch13]\{\textbf{त्रयोदशोऽध्यायः}} & \textbf{१८३---२०४}\\
+~~षड्विंशतितमक्षेत्रम् & १४४---५ & \hyperref[ch13]&#123;\textbf{त्रयोदशोऽध्यायः}} & \textbf{१८३---२०४}\\
 ~~सप्तविंशतितमक्षेत्रम् & १४५---६ & ~~प्रथमक्षेत्रम् & १८३\\
 ~~अष्टाविंशतितमक्षेत्रम् & १४६ & ~~द्वितीयक्षेत्रम् & १८४\\
 ~~एकोनत्रिंशत्तमक्षेत्रम् & १४६---७ & ~~तृतीयक्षेत्रम् & १८४---५\\
@@ -408,14 +408,14 @@ AHMEDĀBĀD, & &  \hspace{1.5in} \textbf{K. P. TRIVEDI }\\
 ~~एकोनचत्वारिंशत्तमक्षेत्रम् & १५६---७ & ~~त्रयोदशक्षेत्रम् & १९१---२\\
 ~~चत्वारिंशत्तमक्षेत्रम् & १५७---८ & ~~चतुर्दशक्षेत्रम् & १९२\\
 ~~एकचत्वारिंशत्तमक्षेत्रम् & १५८---९ & ~~पञ्चदशक्षेत्रम् & १९२---३\\
-\hyperref[ch12]\{\textbf{द्वादशोऽध्यायः}} & \textbf{ १६०---८२} & ~~~~प्रकारान्तरम् & १९४\\
+\hyperref[ch12]&#123;\textbf{द्वादशोऽध्यायः}} & \textbf{ १६०---८२} & ~~~~प्रकारान्तरम् & १९४\\
 ~~प्रथमक्षेत्रम् & १६० & ~~षोडशक्षेत्रम् & १९४---५\\
 ~~द्वितीयक्षेत्रम् & १६०---२ & ~~सप्तदशक्षेत्रम् & १९५---६\\
 ~~तृतीयक्षेत्रम् & १६२---३ & ~~अष्टादशक्षेत्रम् & १९६---८\\
 ~~चतुर्थक्षेत्रम् & १६३---५ & ~~एकोनविंशतितमक्षेत्रम् & १९८---२००\\
 ~~पञ्चमक्षेत्रम् & १६५---६ & ~~विंशतितमक्षेत्रम् & २००---२\\
 ~~षष्ठक्षेत्रम् & १६६---७ & ~~एकविंशतितमक्षेत्रम् & २०२---४\\
-~~सप्तमक्षेत्रम् & १६७---८ & \hyperref[ch14]\{\textbf{चतुर्दशोऽध्यायः}} & \textbf{२०५---१३}\\
+~~सप्तमक्षेत्रम् & १६७---८ & \hyperref[ch14]&#123;\textbf{चतुर्दशोऽध्यायः}} & \textbf{२०५---१३}\\
 ~~अष्टमक्षेत्रम् & १६८ & ~~प्रथमक्षेत्रम् & २०५\\
 ~~नवमक्षेत्रम् & १६९---७० & ~~द्वितीयक्षेत्रम् & २०५---६\\
 ~~~~प्रकारान्तरम् & १७०---२ & &\\

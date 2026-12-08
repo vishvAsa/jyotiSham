@@ -5,8 +5,8 @@ unicode_script = "devanagari"
 
 [[TODO: Proofread]]
 
-\documentclass[]\{article}
-\usepackage[text={4.65in,7.45in}, centering, includefoot]\{geometry}
+\documentclass[]&#123;article}
+\usepackage[text={4.65in,7.45in}, centering, includefoot]&#123;geometry}
 \usepackage{enumerate}
 \usepackage{fancyhdr}
 \pagestyle{fancy}
@@ -30,8 +30,8 @@ unicode_script = "devanagari"
 \usepackage{polyglossia}
 \setdefaultlanguage{english}
 \setotherlanguage{sanskrit}
-\newfontfamily\sanskritfont[Script=Devanagari]\{Shobhika}
-\newfontfamily\s[Script=Devanagari, Scale=0.87]\{Shobhika}
+\newfontfamily\sanskritfont[Script=Devanagari]&#123;Shobhika}
+\newfontfamily\s[Script=Devanagari, Scale=0.87]&#123;Shobhika}
 \usepackage{fontspec}
 \usepackage{fontspec,realscripts}
 \usepackage{footnote}
@@ -254,7 +254,7 @@ During last two years the library of Bhaskaracharya Pratishth-ana has been enric
 
 Bhaskaracharya Pratishthana has recently sought the possession of a
 piece of land released by Competent Authority, Pune Agglomeration Area. I take this opportunity to thank Shri. Ajit 
-\afterpage{\fancyhead[CE,CO]\{\ldots \thepage \ldots}}
+\afterpage{\fancyhead[CE,CO]&#123;\ldots \thepage \ldots}}
 \cfoot{}
 \newpage
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -306,61 +306,61 @@ them.
 \begin{tabular}{llr}
  & & Page\\
 
-& \hyperref[invo]\{INVOCATION AND INTRODUCTION} & 7\\
+& \hyperref[invo]&#123;INVOCATION AND INTRODUCTION} & 7\\
 
-1 & \hyperref[dha]\{{\s{धनर्णषड्विधम्~। }}} &\\
+1 & \hyperref[dha]&#123;{\s{धनर्णषड्विधम्~। }}} &\\
 
  & The SIX RULES for positive and negative numbers & 7 \\
 
-2 & \hyperref[shu]\{{\s{शून्यषड्विधम्~। }}}  & \\
+2 & \hyperref[shu]&#123;{\s{शून्यषड्विधम्~। }}}  & \\
 
 & SIX RULES for ZERO & 9 \\
 
-3 & \hyperref[var]\{{\s{वर्णषड्विधम्~। }}} & \\ 
+3 & \hyperref[var]&#123;{\s{वर्णषड्विधम्~। }}} & \\ 
 
 & SIX RULES for ALGEBRAIC NUMBERS & 10 \\
 
-4 & \hyperref[kar]\{{\s{करणीषड्विधम्~। }}} & \\
+4 & \hyperref[kar]&#123;{\s{करणीषड्विधम्~। }}} & \\
 
 & SIX LAWS for SURDS & 13 \\
 
-5 & \hyperref[kut]\{{\s{कुट्टकविवरणम्~।}}} & \\
+5 & \hyperref[kut]&#123;{\s{कुट्टकविवरणम्~।}}} & \\
 
 & EQUATION of the form $ax + c = by$ & 17 \\
 
-6 & \hyperref[varga]\{{\s{वर्गप्रकृतिः~। }}} & \\
+6 & \hyperref[varga]&#123;{\s{वर्गप्रकृतिः~। }}} & \\
 
 & EQUATION of the form $ax^{2} + b = y^{2}$ & 22 \\
 
-7 & \hyperref[eka]\{{\s{एकवर्णसमीकरणम्~। }}} & \\
+7 & \hyperref[eka]&#123;{\s{एकवर्णसमीकरणम्~। }}} & \\
 
 & EQUATION with one unknown & 26 \\
 
-8 & \hyperref[madh]\{{\s{मध्यमाहरणम्~। }}} & \\
+8 & \hyperref[madh]&#123;{\s{मध्यमाहरणम्~। }}} & \\
 
 & A device to solve a QUADRATIC EQUATION & 33\\
 
-9 & \hyperref[an]\{{\s{अनेकवर्णसमीकरणम्~। }}} & \\
+9 & \hyperref[an]&#123;{\s{अनेकवर्णसमीकरणम्~। }}} & \\
 
 & EQUATIONS involving more than one unknown & 38 \\
 
-10 & \hyperref[aneka]\{{\s{अनेक वर्णसमीकरणान्तर्गतं मध्यमाहरणम्~।}}} & \\
+10 & \hyperref[aneka]&#123;{\s{अनेक वर्णसमीकरणान्तर्गतं मध्यमाहरणम्~।}}} & \\
 
 & Device for solving EQUATIONS with more than & \\
 
  & one unknown & 42 \\
 
-11 & \hyperref[bha]\{{\s{भावितम्~।}}} & \\
+11 & \hyperref[bha]&#123;{\s{भावितम्~।}}} & \\
 
 & EQUATIONS involving product of unknowns & 50\\
 
-& \hyperref[gra]\{{\s{ग्रंथसमाप्तिः~। }}} & \\
+& \hyperref[gra]&#123;{\s{ग्रंथसमाप्तिः~। }}} & \\
 
 & EPILOGUE & 52 \\
 
-& \hyperref[app]\{APPENDIX some words denoting numbers} & 54 \\
+& \hyperref[app]&#123;APPENDIX some words denoting numbers} & 54 \\
 
-& \hyperref[glo]\{GLOSSARY of TECHNICAL TERMS} & 55 \\
+& \hyperref[glo]&#123;GLOSSARY of TECHNICAL TERMS} & 55 \\
 
 \end{tabular}
 \vspace{5pt}
