@@ -5,10 +5,10 @@ unicode_script = "devanagari"
 
 [[TODO: Proofread]]
 
-\documentclass[11pt, openany]{book}
-\usepackage[text={4.65in,7.45in}, centering, includefoot]{geometry}
+\documentclass[11pt, openany]\{book}
+\usepackage[text={4.65in,7.45in}, centering, includefoot]\{geometry}
 
-\usepackage[table, x11names]{xcolor}
+\usepackage[table, x11names]\{xcolor}
 \usepackage{fontspec,realscripts}
 \usepackage{polyglossia}
 
@@ -28,7 +28,7 @@ unicode_script = "devanagari"
 \usepackage{perpage}
 \MakePerPage{footnote}
 %\usepackage{bigfoot}
-%\DeclareNewFootnote[para]{default}
+%\DeclareNewFootnote[para]\{default}
 %\usepackage{dblfnote}
 \usepackage{xspace}
 %\newcommand\nd{\textsuperscript{nd}\xspace}
@@ -47,16 +47,16 @@ linkcolor=blue,
 urlcolor=black
 }
 
-\usepackage[Devanagari, Latin]{ucharclasses}
+\usepackage[Devanagari, Latin]\{ucharclasses}
 
 \setdefaultlanguage{english}
 \setotherlanguage{sanskrit}
-\setmainfont[Scale=1]{Times New Roman}
+\setmainfont[Scale=1]\{Times New Roman}
 
-\newfontfamily\s[Script=Devanagari, Scale=0.9]{Shobhika}
+\newfontfamily\s[Script=Devanagari, Scale=0.9]\{Shobhika}
 \newfontfamily\regular{Times New Roman}
 
-\newcommand{\devanagarinumeral}[1]{%
+\newcommand{\devanagarinumeral}[1]\{%
 	\devanagaridigits{\number \csname c@#1\endcsname}} % for devanagari page numbers
 
 \setTransitionTo{Devanagari}{\s}
@@ -80,7 +80,7 @@ urlcolor=black
 {\large \textit{No. 57 (Part I)}}
 \vspace{2mm}
 
-\line(1,0){50}
+\line(1,0)\{50}
 \vspace{4mm}
 
 {\Large EDITED BY}
@@ -92,7 +92,7 @@ MAHAMAHOPADHYAYA
 {\Large GOPI NATH KAVIRAJ, M.A. }
 \vspace{2mm}
 
-\line(1,0){50}
+\line(1,0)\{50}
 \vspace{4mm}
 
 {\large THE }
@@ -101,14 +101,14 @@ MAHAMAHOPADHYAYA
 {\huge \textbf{GANITA KAUMUDI }}
 \vspace{4mm}
  
-\line(1,0){50}
+\line(1,0)\{50}
 \vspace{6mm}
 
 {\large Only Cover Printed by Ali Bukhsh at the Royal Printing Works, Godowlia, Benares; text printed at the Tara Printing Works, Benares; and published under the authority of the Government, United Provinces by the Superintendent,\\
 Government Printing, Allahabad,}
 \vspace{2mm}
 
-\line(1,0){50}
+\line(1,0)\{50}
 \vspace{2mm}
 
 1936.}
@@ -133,7 +133,7 @@ Government Printing, Allahabad,}
 पद्माकरद्विवेदिना संस्कृता~।
 \vspace{6mm}
 
-\line(1,0){50}
+\line(1,0)\{50}
 \vspace{6mm}
 
 {\Large THE}
@@ -145,7 +145,7 @@ Government Printing, Allahabad,}
 {\Large (\textit{Part I})}
 \vspace{6mm}
 
-\line(1,0){50}
+\line(1,0)\{50}
 \vspace{8mm}
 
 {\small \textbf{EDITED BY\textendash} }\\
@@ -160,7 +160,7 @@ Asst.\;Professor Government Sanskrit College,\\
 BENARES.
 \vspace{4mm}
 
-\line(1,0){50}
+\line(1,0)\{50}
 \vspace{4mm}
 
 1936
@@ -216,9 +216,9 @@ BENARES.
 \end{quote}
 \end{sloppypar}
 
-\afterpage{\fancyhead[RE,LO]{{\small{}}}}
-\afterpage{\fancyhead[CE,CO]{({\small{~\thepage~}})}}
-\afterpage{\fancyhead[LE,RO]{{\small{}}}}
+\afterpage{\fancyhead[RE,LO]\{{\small{}}}}
+\afterpage{\fancyhead[CE,CO]\{({\small{~\thepage~}})}}
+\afterpage{\fancyhead[LE,RO]\{{\small{}}}}
 \cfoot{}
 
 \newpage
@@ -332,7 +332,7 @@ BENARES.
 {\LARGE \textbf{गणितकौमुदी~।}}
 \vspace{4mm}
 
-\line(1,0){60}
+\line(1,0)\{60}
 \end{center}
 \vspace{2mm}
 
@@ -995,9 +995,9 @@ BENARES.
 राश्यन्तरेऽष्टौ योगे वा शतं तौ वद वेत्सि चेत्~॥~१४~॥}}
 \end{quote}
 
-न्यासः~। राश्योर्वर्गान्तरम् ४००। राश्योरन्तरम्~। राश्योर्वर्गान्तरे राश्यन्तरहृते जातो राश्योर्योगः ५०~। \hyperref[1.31]{'योगो द्विष्ठ-'} इति जातौ राशी २९।२१~।\\
+न्यासः~। राश्योर्वर्गान्तरम् ४००। राश्योरन्तरम्~। राश्योर्वर्गान्तरे राश्यन्तरहृते जातो राश्योर्योगः ५०~। \hyperref[1.31]\{'योगो द्विष्ठ-'} इति जातौ राशी २९।२१~।\\
 
-पुनर्न्यासः~। राश्योर्वर्गान्तरम् ४००। राश्योर्योगः १००। वर्गान्तरं योगहृतं जातमन्तरम् ४~। \hyperref[1.31]{'योगो द्विष्ठ-'} इति जातौ राशी ५२।४८~।
+पुनर्न्यासः~। राश्योर्वर्गान्तरम् ४००। राश्योर्योगः १००। वर्गान्तरं योगहृतं जातमन्तरम् ४~। \hyperref[1.31]\{'योगो द्विष्ठ-'} इति जातौ राशी ५२।४८~।
 \vspace{2mm}
 
 \begin{center}
@@ -1023,7 +1023,7 @@ BENARES.
 \newpage
 
 \begin{sloppypar}
-न्यासः~। वर्गयोगः १००~। अन्तरम् २~। वर्गयोगाद्द्विगुणात् २००~। अन्तरवर्गेण ४ ऊनितात् १९६~। पदं जातो योगः १४~। \hyperref[1.31]{'योगो द्विष्ठ-'} इति जातौ राशी ८।६~।\renewcommand{\thefootnote}{}\footnote{$=$ या$^{\scriptsize{\hbox{२}}} +$ का$^{\scriptsize{\hbox{२}}}$, द्विगुणा $=$ २ या$^{\scriptsize{\hbox{२}}} +$ २ का$^{\scriptsize{\hbox{२}}}$~। अस्या अन्तरवर्गः (या $-$ का)$^{\scriptsize{\hbox{२}}} =$ या$^{\scriptsize{\hbox{२}}} -$ २ याका $+$ का$^{\scriptsize{\hbox{२}}}$ विशोध्य जातो युतिवर्गः $=$ या$^{\scriptsize{\hbox{२}}} +$ २ याका $+$ का$^{\scriptsize{\hbox{२}}}$~। अस्य पदं योगो भवत्येव~। {\color{violet}'कर्णस्य वर्गाद्द्विगुणाद्विशोध्यः'} इत्यादि {\color{violet}भास्करो}क्तमेवेदम्~।
+न्यासः~। वर्गयोगः १००~। अन्तरम् २~। वर्गयोगाद्द्विगुणात् २००~। अन्तरवर्गेण ४ ऊनितात् १९६~। पदं जातो योगः १४~। \hyperref[1.31]\{'योगो द्विष्ठ-'} इति जातौ राशी ८।६~।\renewcommand{\thefootnote}{}\footnote{$=$ या$^{\scriptsize{\hbox{२}}} +$ का$^{\scriptsize{\hbox{२}}}$, द्विगुणा $=$ २ या$^{\scriptsize{\hbox{२}}} +$ २ का$^{\scriptsize{\hbox{२}}}$~। अस्या अन्तरवर्गः (या $-$ का)$^{\scriptsize{\hbox{२}}} =$ या$^{\scriptsize{\hbox{२}}} -$ २ याका $+$ का$^{\scriptsize{\hbox{२}}}$ विशोध्य जातो युतिवर्गः $=$ या$^{\scriptsize{\hbox{२}}} +$ २ याका $+$ का$^{\scriptsize{\hbox{२}}}$~। अस्य पदं योगो भवत्येव~। {\color{violet}'कर्णस्य वर्गाद्द्विगुणाद्विशोध्यः'} इत्यादि {\color{violet}भास्करो}क्तमेवेदम्~।
 \vspace{2mm}
 }
 \vspace{2mm}
@@ -1065,7 +1065,7 @@ BENARES.
 वधः शतत्रयं वत्स तौ राशी वद वेत्सि चेत्~॥}}
 \end{quote}
 
-न्यासः~। राश्योर्वधः ३००~। वर्गान्तरम् १७५~। अत्र वधवर्गो वधः ९००००~। कृत्य-न्तरमन्तरम् १७५~। \hyperref[1.35]{'राश्योर्विवरकृतियुतात्'} इति वक्ष्यमाणसूत्रेण जातो योगः ६२५~। \hyperref[1.31]{'योगो द्विष्ठ-'} इति सूत्रेण जातौ राशी ४००।२२५~। अनयोर्मूले २०।१५ एतावेव वास्तवौ राशी~।
+न्यासः~। राश्योर्वधः ३००~। वर्गान्तरम् १७५~। अत्र वधवर्गो वधः ९००००~। कृत्य-न्तरमन्तरम् १७५~। \hyperref[1.35]\{'राश्योर्विवरकृतियुतात्'} इति वक्ष्यमाणसूत्रेण जातो योगः ६२५~। \hyperref[1.31]\{'योगो द्विष्ठ-'} इति सूत्रेण जातौ राशी ४००।२२५~। अनयोर्मूले २०।१५ एतावेव वास्तवौ राशी~।
 \end{sloppypar}
 
 \newpage
@@ -1092,7 +1092,7 @@ BENARES.
 युतितोऽन्तरमाचक्ष्व जानासि यदि सङ्क्रमम्~॥~१५~॥}}
 \end{quote}
 
-न्यासः~। राशिघातः ६०~। राश्यन्तरम् ७~। राश्यन्तरकृतिः ४९~। अनया, राशिघातात् ६० चतुर्गुणात् २४० युक्तात् २८९ मूलम् १७ जातो योगः~। \hyperref[1.31]{'योगो द्विष्ठ-'} इति क्रियया जातौ राशी १२।५~।
+न्यासः~। राशिघातः ६०~। राश्यन्तरम् ७~। राश्यन्तरकृतिः ४९~। अनया, राशिघातात् ६० चतुर्गुणात् २४० युक्तात् २८९ मूलम् १७ जातो योगः~। \hyperref[1.31]\{'योगो द्विष्ठ-'} इति क्रियया जातौ राशी १२।५~।
 \vspace{2mm}
 
 \begin{center}
@@ -1122,7 +1122,7 @@ BENARES.
 \newpage
 
 \begin{sloppypar}
-\noindent अतो योगः ३५~। अन्तरमुद्दिष्टम् ५~। \hyperref[1.31]{'योगो द्विष्ठ-'} इति जातौ राशी २०।१५~।\renewcommand{\thefootnote}{}\footnote{$\begin{matrix}
+\noindent अतो योगः ३५~। अन्तरमुद्दिष्टम् ५~। \hyperref[1.31]\{'योगो द्विष्ठ-'} इति जातौ राशी २०।१५~।\renewcommand{\thefootnote}{}\footnote{$\begin{matrix}
 \mbox{{अं = या $-$ का}}\\
 \vspace{-1mm}
 \mbox{{घा = याका~~~~}}
@@ -1146,7 +1146,7 @@ BENARES.
 
 \phantomsection \label{1.37}
 \begin{quote}
-\renewcommand{\thefootnote}{१}\footnote{अत्रोपपत्त्यर्थं \hyperref[1.33]{३३} सूत्रं द्रष्टव्यम्~।}{\large \textbf{{\color{purple}वर्गसमासाद्द्विगुणात् \\
+\renewcommand{\thefootnote}{१}\footnote{अत्रोपपत्त्यर्थं \hyperref[1.33]\{३३} सूत्रं द्रष्टव्यम्~।}{\large \textbf{{\color{purple}वर्गसमासाद्द्विगुणात् \\
 युतिकृतिहीनात् पदं विवरम्~।}}}
 \end{quote}
 
@@ -1158,7 +1158,7 @@ BENARES.
 तौ राशी कथयाशु त्वं वेत्सि सङ्क्रमणं यदि~॥~१७~॥}}
 \end{quote}
 
-न्यासः~। वर्गयोगः १००~। राशियोगः १४~। अत्रापि वर्गयोगाद्द्विगुणात् २०० राशियोग-वर्गेण १९६ हीनात् ४ पदं जातं विवरम्~। \hyperref[1.31]{"योगो द्विष्ठ-"} इति जातौ राशी ८।६~। शेषं क्षेत्रोपयोगि तत्रैव वक्ष्ये~।
+न्यासः~। वर्गयोगः १००~। राशियोगः १४~। अत्रापि वर्गयोगाद्द्विगुणात् २०० राशियोग-वर्गेण १९६ हीनात् ४ पदं जातं विवरम्~। \hyperref[1.31]\{"योगो द्विष्ठ-"} इति जातौ राशी ८।६~। शेषं क्षेत्रोपयोगि तत्रैव वक्ष्ये~।
 
 \begin{center}
 \textbf{इति सङ्कमणम्~।}\\
@@ -1523,13 +1523,13 @@ BENARES.
 \hspace{2mm} यथाचार्योक्तोदाहरणे प्रथमं राशौ राशिमूलत्रयोनिते शेषं दृश्यम् $=$ ४~।
 \vspace{1mm}
 
-\hspace{2mm} अतः, \hyperref[1.39]{३९} सूत्रेण अन्तरम् $=$ ३, वधः $=$ ४~।
+\hspace{2mm} अतः, \hyperref[1.39]\{३९} सूत्रेण अन्तरम् $=$ ३, वधः $=$ ४~।
 \vspace{1mm}
 
 \hspace{2mm} ततो योगः $= \sqrt{{\hbox{अं}}^{\scriptsize{\hbox{२}}} + {\hbox{४\,ब}}} = \sqrt{{\hbox{९}} + {\hbox{१६}}} =$ ५~।
 \vspace{2mm}
 
-\hspace{2mm} सङ्क्रमणतो जातौ राशी ४।१ं~। \hyperref[1.39]{'क्षयगे मूलेऽनल्पम्'} इत्यादि विशेषवाक्येन राशिः $=$ ४$^{\scriptsize{\hbox{२}}} =$ १६~।
+\hspace{2mm} सङ्क्रमणतो जातौ राशी ४।१ं~। \hyperref[1.39]\{'क्षयगे मूलेऽनल्पम्'} इत्यादि विशेषवाक्येन राशिः $=$ ४$^{\scriptsize{\hbox{२}}} =$ १६~।
 \vspace{1mm}
 
 \hspace{2mm} पुनः 'स को राशिर्यः स्वत्रिलवोनः षोडश स्युः' इत्यत्र स्व ~$\dfrac{{\footnotesize{\hbox{१ं}}}}{{\footnotesize{\hbox{३}}}}$~। दृ १६~। विलोमविधिना {\color{violet}'अथ स्वांशाधिकोने तु लवाढ्योनो हरो हरः'} इत्यादिना जातो राशिः २४~। एवं सर्वत्र~।}{\large \textbf{{\color{purple}उक्तनिजविधिवदन्त्यात् \\
@@ -1591,7 +1591,7 @@ BENARES.
 \hspace{2mm} समशोधनेन ~~रूफ.य$^{\scriptsize{\hbox{२}}} -$ य $=$ अं + आ.रूफ
 \vspace{1mm}
 
-\hspace{2mm} अस्मात् \hyperref[1.39]{३९} सूत्रविधिना राशिज्ञानं सुगमम्~। इति~।}{\large \textbf{{\color{purple}रूपोत्थघ्नाद्याग्रं \\
+\hspace{2mm} अस्मात् \hyperref[1.39]\{३९} सूत्रविधिना राशिज्ञानं सुगमम्~। इति~।}{\large \textbf{{\color{purple}रूपोत्थघ्नाद्याग्रं \\
 योज्यान्त्याग्रे विधिः प्राग्वत्~।}}}
 \end{quote}
 
@@ -1608,7 +1608,7 @@ $= \dfrac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{५}}}}$
 \hspace{2mm} तत्र सूत्रानुसारेण अग्रमानम् ~~रूफआ $+$ अ $= \dfrac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{५}}}} +$ १ $= \dfrac{{\footnotesize{\hbox{६}}}}{{\footnotesize{\hbox{५}}}}$~।
 \vspace{1mm}
 
-(ततो \hyperref[1.39]{रूपोत्थहृतपदाग्रे} इत्यादिना)
+(ततो \hyperref[1.39]\{रूपोत्थहृतपदाग्रे} इत्यादिना)
 \vspace{1mm}
 
 \hspace{2mm} अन्तरम् $= \dfrac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{रूफ}}}} =$ ५, वधः $= \dfrac{{\footnotesize{\hbox{६}}}}{{\footnotesize{\hbox{५}}}} \div$ रूफ $=$ ६~।
@@ -1617,7 +1617,7 @@ $= \dfrac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{५}}}}$
 \hspace{2mm} ततो योगः $= \sqrt{{\hbox{अं}}^{\scriptsize{\hbox{२}}} + {\hbox{४\,ब}}} = \sqrt{{\hbox{२५}} + {\hbox{२४}}} = \sqrt{{\hbox{४९}}} =$ ७~।
 \vspace{2mm}
 
-जातौ राशी ६।१~। \hyperref[1.39]{क्षयगे मूले}, इति विशेषवाक्येन राशिः $=$ ६$^{\scriptsize{\hbox{२}}} =$ ३६~।
+जातौ राशी ६।१~। \hyperref[1.39]\{क्षयगे मूले}, इति विशेषवाक्येन राशिः $=$ ६$^{\scriptsize{\hbox{२}}} =$ ३६~।
 \vspace{2mm}
 }\textbf{{\color{red}गणेशं पद्मेन त्रिनयनहरिब्रह्मदिनपान् \\
 विलोमैः शेषांशैर्विषयलवपूर्वैश्च कमलाम्~।\\
@@ -1715,7 +1715,7 @@ $= \dfrac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{५}}}}$
 \hspace{6mm} $\therefore$ या $= \dfrac{{\footnotesize {\hbox{यो}} \pm \sqrt{{\hbox{यो}}^{\scriptsize{\hbox{२}}} - {\hbox{४\,घा}}}}}{{\footnotesize{\hbox{२}}}}$
 \vspace{2mm}
 
-\hspace{2mm} अतोऽत्र \hyperref[1.35]{३५} सूत्रस्य क्रियोत्पद्यत इत्युपपन्नं सर्वम्~।}{\large \textbf{{\color{purple}स्वांशकभक्तश्छेदो \\
+\hspace{2mm} अतोऽत्र \hyperref[1.35]\{३५} सूत्रस्य क्रियोत्पद्यत इत्युपपन्नं सर्वम्~।}{\large \textbf{{\color{purple}स्वांशकभक्तश्छेदो \\
 रूपहराख्यो द्विनिघ्नहीनहतः~॥~४२~॥ \\
 रूपहरवर्गयुक्तो \\
 योगः स्याद्धीनवर्गयुतदृश्यः~।\\ 
@@ -2166,7 +2166,7 @@ $\therefore \, {\hbox{या}}^{\scriptsize{\hbox{२}}} =$ का $-$ १ \hspa
 \hspace{2mm} मूलग्रहणेन~~ य $- {\hbox{इ}}^{\scriptsize{\hbox{२}}}$\,(अ $+$ क) $= \pm$ २\,इ $\sqrt{{\hbox{अक.इ}}^{\scriptsize{\hbox{२}}} + {\hbox{क्षे}}}$
 \vspace{1mm}
 
-\footnotemark \hyperref[f1]{*}\,अतः~~ य $= {\hbox{इ}}^{\scriptsize{\hbox{२}}}$\,(अ $+$ क) $\pm$ २\,इ $\sqrt{{\hbox{अक.इ}}^{\scriptsize{\hbox{२}}} + {\hbox{क्षे}}}$
+\footnotemark \hyperref[f1]\{*}\,अतः~~ य $= {\hbox{इ}}^{\scriptsize{\hbox{२}}}$\,(अ $+$ क) $\pm$ २\,इ $\sqrt{{\hbox{अक.इ}}^{\scriptsize{\hbox{२}}} + {\hbox{क्षे}}}$
 \vspace{1mm}
 
 \hspace{2mm} प्रकृते क्षे $=$ १ तेन परमाल्पं राशिमानं शून्यं भवितुमर्हति तच्च तदैव सम्पद्यते
@@ -3097,7 +3097,7 @@ $\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{२}}}}$ & ३\,$\frac{
 \end{quote}
 
 \begin{sloppypar}
-न्यासः~। क्रयः ८ विक्रयः ५ लाभः ६०~। अत्र \hyperref[2.1]{'मिश्रं भवेत् क्रयार्घ'}\textendash \,इत्यादिविधिना क्रयो मिश्रधनाख्यः~। विक्रयोनः क्रयो लाभः~। यदि लाभस्यास्य ३ मिश्रधनमूले ८।५ तदा षष्टेः ६० क इति जाते मिश्रमूलधने १६०।१००~॥
+न्यासः~। क्रयः ८ विक्रयः ५ लाभः ६०~। अत्र \hyperref[2.1]\{'मिश्रं भवेत् क्रयार्घ'}\textendash \,इत्यादिविधिना क्रयो मिश्रधनाख्यः~। विक्रयोनः क्रयो लाभः~। यदि लाभस्यास्य ३ मिश्रधनमूले ८।५ तदा षष्टेः ६० क इति जाते मिश्रमूलधने १६०।१००~॥
 \vspace{3mm}
 
 अथाज्ञातक्रये न्यासः~। क्रयः ८ विक्रयः ५ मिश्र-धनमूलधने १६०।१००~। अत्रानुपातः~। यदि विक्रयस्यास्य १०० अयं क्रयः १६० तदास्य ५ क इति जातः क्रयः ८~॥
@@ -3271,7 +3271,7 @@ $\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{२}}}}$ & ३\,$\frac{
 \vspace{1mm}
 \end{matrix}$}\; लाभमिश्रम् २९३~।\\
 
-अत्रापि \hyperref[2.3]{'निजभागहते मूल्ये'} इत्यादिना रूपसमराशीनां सलाभमूलधनानि\, $\frac{{\footnotesize{\hbox{५}}}}{{\footnotesize{\hbox{६}}}}\, \frac{{\footnotesize{\hbox{६}}}}{{\footnotesize{\hbox{७}}}}\, \frac{{\footnotesize{\hbox{७}}}}{{\footnotesize{\hbox{८}}}}$~। एभ्यः पूर्वमूलान्यपास्य जाताः पृथग्लाभाः
+अत्रापि \hyperref[2.3]\{'निजभागहते मूल्ये'} इत्यादिना रूपसमराशीनां सलाभमूलधनानि\, $\frac{{\footnotesize{\hbox{५}}}}{{\footnotesize{\hbox{६}}}}\, \frac{{\footnotesize{\hbox{६}}}}{{\footnotesize{\hbox{७}}}}\, \frac{{\footnotesize{\hbox{७}}}}{{\footnotesize{\hbox{८}}}}$~। एभ्यः पूर्वमूलान्यपास्य जाताः पृथग्लाभाः
 \end{sloppypar}
 
 \newpage
@@ -3485,7 +3485,7 @@ $\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{२}}}}$ & ३\,$\frac{
 ~~१~ ~~~७ & ~~१~ ~~१० \\
 १००~~ १ & १००~~ १ \\
 ५~~~~~ & ४~~~~~
-\end{tabular}\end{small}\; अत्र करणमिष्टम् १~। अस्य कला-न्तरम्\, $\frac{{\footnotesize{\hbox{७}}}}{{\footnotesize{\hbox{२०}}}}$~। $\frac{{\footnotesize{\hbox{२}}}}{{\footnotesize{\hbox{५}}}}$~। \hyperref[2.4.1]{'हीनाधिकेष्ट-'} इति, इष्टाद्रूपादपास्य शेषे\, $\frac{{\footnotesize{\hbox{१३}}}}{{\footnotesize{\hbox{२०}}}}$~। $\frac{{\footnotesize{\hbox{३}}}}{{\footnotesize{\hbox{५}}}}$~। आभ्यां पृथगिष्टे भक्ते जाते मूलधने\, $\frac{{\footnotesize{\hbox{२०}}}}{{\footnotesize{\hbox{१३}}}}$~। $\frac{{\footnotesize{\hbox{५}}}}{{\footnotesize{\hbox{३}}}}$~। एते पृथग्रूपान्तरिते जाते कलान्तरे\, $\frac{{\footnotesize{\hbox{७}}}}{{\footnotesize{\hbox{२०}}}}$~। $\frac{{\footnotesize{\hbox{२}}}}{{\footnotesize{\hbox{५}}}}$~। अभिन्नार्थम् एकोनचत्वारिंशता गुणिते जाते मूलधने ६०।६५ कलान्तरे च २६।२१~। समधने ८६।८६~।\\
+\end{tabular}\end{small}\; अत्र करणमिष्टम् १~। अस्य कला-न्तरम्\, $\frac{{\footnotesize{\hbox{७}}}}{{\footnotesize{\hbox{२०}}}}$~। $\frac{{\footnotesize{\hbox{२}}}}{{\footnotesize{\hbox{५}}}}$~। \hyperref[2.4.1]\{'हीनाधिकेष्ट-'} इति, इष्टाद्रूपादपास्य शेषे\, $\frac{{\footnotesize{\hbox{१३}}}}{{\footnotesize{\hbox{२०}}}}$~। $\frac{{\footnotesize{\hbox{३}}}}{{\footnotesize{\hbox{५}}}}$~। आभ्यां पृथगिष्टे भक्ते जाते मूलधने\, $\frac{{\footnotesize{\hbox{२०}}}}{{\footnotesize{\hbox{१३}}}}$~। $\frac{{\footnotesize{\hbox{५}}}}{{\footnotesize{\hbox{३}}}}$~। एते पृथग्रूपान्तरिते जाते कलान्तरे\, $\frac{{\footnotesize{\hbox{७}}}}{{\footnotesize{\hbox{२०}}}}$~। $\frac{{\footnotesize{\hbox{२}}}}{{\footnotesize{\hbox{५}}}}$~। अभिन्नार्थम् एकोनचत्वारिंशता गुणिते जाते मूलधने ६०।६५ कलान्तरे च २६।२१~। समधने ८६।८६~।\\
 
 द्वितीयोदाहरणे अन्योऽन्यकलान्तरवर्जिते समे मूलधने आलापिते तदर्थं न्यासः~।
 \vspace{2mm}
@@ -3494,7 +3494,7 @@ $\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{२}}}}$ & ३\,$\frac{
 ~~१~ ~~~७ & ~~१~ ~~१० \\
 १००~~ १ & १००~~ १ \\
 ५~~~~~ & ४~~~~~
-\end{tabular}\end{small}\; अत्र करणम्~। प्राग्वत् कलान्तरे\, $\frac{{\footnotesize{\hbox{७}}}}{{\footnotesize{\hbox{२०}}}}$~। $\frac{{\footnotesize{\hbox{२}}}}{{\footnotesize{\hbox{५}}}}$~। \hyperref[2.4.1]{'हीनाधिकेष्ट-'} इति रूपाधिके\, $\frac{{\footnotesize{\hbox{२७}}}}{{\footnotesize{\hbox{२०}}}}$~। $\frac{{\footnotesize{\hbox{७}}}}{{\footnotesize{\hbox{५}}}}$~। आभ्यां पृथगिष्टे हृते जाते मूलधने\, $\frac{{\footnotesize{\hbox{२०}}}}{{\footnotesize{\hbox{२७}}}}$~। $\frac{{\footnotesize{\hbox{५}}}}{{\footnotesize{\hbox{७}}}}$~। एते रूपान्तरिते जाते कलान्तरे\, $\frac{{\footnotesize{\hbox{७}}}}{{\footnotesize{\hbox{२७}}}}$~। $\frac{{\footnotesize{\hbox{२}}}}{{\footnotesize{\hbox{७}}}}$~। अन्योऽन्यकलान्तरवर्जिते मूलधने समे\, $\frac{{\footnotesize{\hbox{८६}}}}{{\footnotesize{\hbox{१८९}}}}$~। $\frac{{\footnotesize{\hbox{८६}}}}{{\footnotesize{\hbox{१८९}}}}$~। अभिन्नार्थम् एकोननवत्यधिकशतगुणिते जाते अभिन्ने १४०।१३५~। कलान्तरे ५४।४९~। समधने ८६।८६~।\\
+\end{tabular}\end{small}\; अत्र करणम्~। प्राग्वत् कलान्तरे\, $\frac{{\footnotesize{\hbox{७}}}}{{\footnotesize{\hbox{२०}}}}$~। $\frac{{\footnotesize{\hbox{२}}}}{{\footnotesize{\hbox{५}}}}$~। \hyperref[2.4.1]\{'हीनाधिकेष्ट-'} इति रूपाधिके\, $\frac{{\footnotesize{\hbox{२७}}}}{{\footnotesize{\hbox{२०}}}}$~। $\frac{{\footnotesize{\hbox{७}}}}{{\footnotesize{\hbox{५}}}}$~। आभ्यां पृथगिष्टे हृते जाते मूलधने\, $\frac{{\footnotesize{\hbox{२०}}}}{{\footnotesize{\hbox{२७}}}}$~। $\frac{{\footnotesize{\hbox{५}}}}{{\footnotesize{\hbox{७}}}}$~। एते रूपान्तरिते जाते कलान्तरे\, $\frac{{\footnotesize{\hbox{७}}}}{{\footnotesize{\hbox{२७}}}}$~। $\frac{{\footnotesize{\hbox{२}}}}{{\footnotesize{\hbox{७}}}}$~। अन्योऽन्यकलान्तरवर्जिते मूलधने समे\, $\frac{{\footnotesize{\hbox{८६}}}}{{\footnotesize{\hbox{१८९}}}}$~। $\frac{{\footnotesize{\hbox{८६}}}}{{\footnotesize{\hbox{१८९}}}}$~। अभिन्नार्थम् एकोननवत्यधिकशतगुणिते जाते अभिन्ने १४०।१३५~। कलान्तरे ५४।४९~। समधने ८६।८६~।\\
 \end{sloppypar}
 
 \noindent \textbf{सूत्रम्~।}
@@ -3550,7 +3550,7 @@ $\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{२}}}}$ & ३\,$\frac{
 ~०~~~~ ० & ~५~~ ३६
 \end{tabular}\end{small}\; मिश्रधनम् ४१~।\\
 
-अत्र \hyperref[2.5]{'विहिते विपरीतफले-'} इति पक्षयोर्घातौ १००।७२०~। प्रक्षेपकरणेन जाते कलान्तरे ५।३६~।
+अत्र \hyperref[2.5]\{'विहिते विपरीतफले-'} इति पक्षयोर्घातौ १००।७२०~। प्रक्षेपकरणेन जाते कलान्तरे ५।३६~।
 
 \newpage
 
@@ -3601,11 +3601,11 @@ $\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{२}}}}$ & ३\,$\frac{
 ~१~ & १२ \\
 १०० & ~० \\
 ~०~ & ३६
-\end{tabular}\end{small}\; मिश्रम् ६५~। अत्र \hyperref[2.7]{'विहिते विपरीतफले-'} इति बहुराशिघातः ३६०० अल्पराशिघातेन १२ भक्तो जातो घातः ३००~।
+\end{tabular}\end{small}\; मिश्रम् ६५~। अत्र \hyperref[2.7]\{'विहिते विपरीतफले-'} इति बहुराशिघातः ३६०० अल्पराशिघातेन १२ भक्तो जातो घातः ३००~।
 
 \newpage
 
-\noindent योगः ६५~। \hyperref[1.35]{'योगकृतेश्च-'} इति जातमन्तरम् ५५~। \hyperref[1.31]{'योगो द्विष्ठ-'} इति जाते प्रमाणफलमूलधने ५।६०~।\\
+\noindent योगः ६५~। \hyperref[1.35]\{'योगकृतेश्च-'} इति जातमन्तरम् ५५~। \hyperref[1.31]\{'योगो द्विष्ठ-'} इति जाते प्रमाणफलमूलधने ५।६०~।\\
 
 प्रमाणफलकालयोगे न्यासः~। \begin{small}\begin{tabular}{c|}
 ~१~~ ~~० \\
@@ -3662,7 +3662,7 @@ $\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{२}}}}$ & ३\,$\frac{
 न्यासः \begin{small}\begin{tabular}{c|}
 ~~४~~ ~३ \\
 १५०~~ 
-\end{tabular}\end{small}\; मिश्रम् २२~। अत्र धनं १५० निजकाल\textendash \,४\textendash \,हतं ६०० परकाल\textendash \,३\textendash \,हृतं २०० कयो राश्योरन्तरम्~। एतस्मिन् मिश्र\textendash \,२२\textendash \,हते जातो घातः ४४००~।~\hyperref[1.35]{'राश्योर्विवर-कृतियुताद्-'} इत्यादिना जातो योगः २४०~। सङ्क्रमेण जातौ राशी २२०।२०~। मूलोनिते कलान्तरं भवेदिति धनराशिरल्पो ग्राह्यः~।\\
+\end{tabular}\end{small}\; मिश्रम् २२~। अत्र धनं १५० निजकाल\textendash \,४\textendash \,हतं ६०० परकाल\textendash \,३\textendash \,हृतं २०० कयो राश्योरन्तरम्~। एतस्मिन् मिश्र\textendash \,२२\textendash \,हते जातो घातः ४४००~।~\hyperref[1.35]\{'राश्योर्विवर-कृतियुताद्-'} इत्यादिना जातो योगः २४०~। सङ्क्रमेण जातौ राशी २२०।२०~। मूलोनिते कलान्तरं भवेदिति धनराशिरल्पो ग्राह्यः~।\\
 
 \noindent \textbf{सूत्रम्~।}
 
@@ -3909,7 +3909,7 @@ $\frac{{\footnotesize{\hbox{१००}}}}{{\footnotesize{\hbox{१}}}} ~~~~\frac
 \end{tabular}\end{small}
 \end{minipage} 
 \hfill
-\begin{minipage}[c]{0.7\textwidth} 
+\begin{minipage}[c]\{0.7\textwidth} 
 लब्धं कलान्तरम्\, $\frac{{\footnotesize{\hbox{३१३५१६७५}}}}{{\footnotesize{\hbox{३५०१०६९}}}}$~। एतन्मूलधनेनानेन\, $\frac{{\footnotesize{\hbox{१०४७५}}}}{{\footnotesize{\hbox{४२९}}}}$\, युतम्~।
 \vspace{2mm}
 
@@ -4690,7 +4690,7 @@ $\frac{{\footnotesize{\hbox{१००}}}}{{\footnotesize{\hbox{१}}}} ~~~~\frac
 \newpage
 
 \begin{sloppypar}
-\noindent $\frac{{\footnotesize{\hbox{२}}}}{{\footnotesize{\hbox{६}}}}$\,।\,$\frac{{\footnotesize{\hbox{२}}}}{{\footnotesize{\hbox{५}}}}$\,।\,$\frac{{\footnotesize{\hbox{२}}}}{{\footnotesize{\hbox{४}}}}$\, निजभाग\textendash \,$\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{७}}}}$\textendash \,युताः\, $\frac{{\footnotesize{\hbox{२०}}}}{{\footnotesize{\hbox{४२}}}}$\,।\,$\frac{{\footnotesize{\hbox{१९}}}}{{\footnotesize{\hbox{३५}}}}$\,।\,$\frac{{\footnotesize{\hbox{१८}}}}{{\footnotesize{\hbox{२८}}}}$~। एते परैः स्वरूपैर्गुणकैः ४।५।६ भक्ता जाताः\, $\frac{{\footnotesize{\hbox{२०}}}}{{\footnotesize{\hbox{१६८}}}}$\,।\,$\frac{{\footnotesize{\hbox{१९}}}}{{\footnotesize{\hbox{१७५}}}}$\,।\,$\frac{{\footnotesize{\hbox{१८}}}}{{\footnotesize{\hbox{१६८}}}}$~। एषां योगः\,$\frac{{\footnotesize{\hbox{१४०६}}}}{{\footnotesize{\hbox{४२००}}}}$~। निजगुणकेन सैकेन ३ हृतो जातः\, $\frac{{\footnotesize{\hbox{७०३}}}}{{\footnotesize{\hbox{६३००}}}}$~। एतत् प्रथमधनम्~। एवमन्येषां त्रयाणां धनानि\, $\frac{{\footnotesize{\hbox{७१९}}}}{{\footnotesize{\hbox{१६८००}}}}$\,।\,$\frac{{\footnotesize{\hbox{२३}}}}{{\footnotesize{\hbox{४२०}}}}$\,।\,$\frac{{\footnotesize{\hbox{११५}}}}{{\footnotesize{\hbox{२०१६}}}}$~। परधनयोगः\,$\frac{{\footnotesize{\hbox{४८७}}}}{{\footnotesize{\hbox{३१५०}}}}$~। निजगुणकेनानेन २ हतः\,$\frac{{\footnotesize{\hbox{४८७}}}}{{\footnotesize{\hbox{१५७५}}}}$~। \hyperref[2.31]{'स्वस्ववर्जितः'} इति निजधनेनानेन\, $\frac{{\footnotesize{\hbox{७०३}}}}{{\footnotesize{\hbox{६३००}}}}$\, वर्जितः\, $\frac{{\footnotesize{\hbox{४१}}}}{{\footnotesize{\hbox{१४०}}}}$~। भिन्नभागेनानेन\, $\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{७}}}}$\, हृतो जातो निजधनम्\, $\frac{{\footnotesize{\hbox{४१}}}}{{\footnotesize{\hbox{२०}}}}$~। एवं पृथक् पृथक् परधनेभ्योऽपि निधानं सममेव~। अभिन्नार्थं समच्छेदी कृताः~। $\frac{{\footnotesize{\hbox{८२४}}}}{{\footnotesize{\hbox{५०४००}}}}$\,।\,$\frac{{\footnotesize{\hbox{२१५७}}}}{{\footnotesize{\hbox{५०४००}}}}$\,।\,$\frac{{\footnotesize{\hbox{२७६०}}}}{{\footnotesize{\hbox{५०४००}}}}$\,।\,$\frac{{\footnotesize{\hbox{२८७५}}}}{{\footnotesize{\hbox{५०४००}}}}$\,। निधानं च १०३३२०~। छेदसमेनेष्टेन जातान्यभिन्नानि ८२४।२१५७।२७६०।२८७५~। निधानं च १०३३२०~॥~अथवांशाः\, $\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{७}}}}$\,।\,$\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{६}}}}$\,।\,$\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{५}}}}$\,।\,$\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{४}}}}$\, कृतसमहरलोपाः ६०।७०।८४।१०५~। एभ्यः पूर्ववत् तान्येव धनानि साध्यानि~।\\
+\noindent $\frac{{\footnotesize{\hbox{२}}}}{{\footnotesize{\hbox{६}}}}$\,।\,$\frac{{\footnotesize{\hbox{२}}}}{{\footnotesize{\hbox{५}}}}$\,।\,$\frac{{\footnotesize{\hbox{२}}}}{{\footnotesize{\hbox{४}}}}$\, निजभाग\textendash \,$\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{७}}}}$\textendash \,युताः\, $\frac{{\footnotesize{\hbox{२०}}}}{{\footnotesize{\hbox{४२}}}}$\,।\,$\frac{{\footnotesize{\hbox{१९}}}}{{\footnotesize{\hbox{३५}}}}$\,।\,$\frac{{\footnotesize{\hbox{१८}}}}{{\footnotesize{\hbox{२८}}}}$~। एते परैः स्वरूपैर्गुणकैः ४।५।६ भक्ता जाताः\, $\frac{{\footnotesize{\hbox{२०}}}}{{\footnotesize{\hbox{१६८}}}}$\,।\,$\frac{{\footnotesize{\hbox{१९}}}}{{\footnotesize{\hbox{१७५}}}}$\,।\,$\frac{{\footnotesize{\hbox{१८}}}}{{\footnotesize{\hbox{१६८}}}}$~। एषां योगः\,$\frac{{\footnotesize{\hbox{१४०६}}}}{{\footnotesize{\hbox{४२००}}}}$~। निजगुणकेन सैकेन ३ हृतो जातः\, $\frac{{\footnotesize{\hbox{७०३}}}}{{\footnotesize{\hbox{६३००}}}}$~। एतत् प्रथमधनम्~। एवमन्येषां त्रयाणां धनानि\, $\frac{{\footnotesize{\hbox{७१९}}}}{{\footnotesize{\hbox{१६८००}}}}$\,।\,$\frac{{\footnotesize{\hbox{२३}}}}{{\footnotesize{\hbox{४२०}}}}$\,।\,$\frac{{\footnotesize{\hbox{११५}}}}{{\footnotesize{\hbox{२०१६}}}}$~। परधनयोगः\,$\frac{{\footnotesize{\hbox{४८७}}}}{{\footnotesize{\hbox{३१५०}}}}$~। निजगुणकेनानेन २ हतः\,$\frac{{\footnotesize{\hbox{४८७}}}}{{\footnotesize{\hbox{१५७५}}}}$~। \hyperref[2.31]\{'स्वस्ववर्जितः'} इति निजधनेनानेन\, $\frac{{\footnotesize{\hbox{७०३}}}}{{\footnotesize{\hbox{६३००}}}}$\, वर्जितः\, $\frac{{\footnotesize{\hbox{४१}}}}{{\footnotesize{\hbox{१४०}}}}$~। भिन्नभागेनानेन\, $\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{७}}}}$\, हृतो जातो निजधनम्\, $\frac{{\footnotesize{\hbox{४१}}}}{{\footnotesize{\hbox{२०}}}}$~। एवं पृथक् पृथक् परधनेभ्योऽपि निधानं सममेव~। अभिन्नार्थं समच्छेदी कृताः~। $\frac{{\footnotesize{\hbox{८२४}}}}{{\footnotesize{\hbox{५०४००}}}}$\,।\,$\frac{{\footnotesize{\hbox{२१५७}}}}{{\footnotesize{\hbox{५०४००}}}}$\,।\,$\frac{{\footnotesize{\hbox{२७६०}}}}{{\footnotesize{\hbox{५०४००}}}}$\,।\,$\frac{{\footnotesize{\hbox{२८७५}}}}{{\footnotesize{\hbox{५०४००}}}}$\,। निधानं च १०३३२०~। छेदसमेनेष्टेन जातान्यभिन्नानि ८२४।२१५७।२७६०।२८७५~। निधानं च १०३३२०~॥~अथवांशाः\, $\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{७}}}}$\,।\,$\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{६}}}}$\,।\,$\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{५}}}}$\,।\,$\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{४}}}}$\, कृतसमहरलोपाः ६०।७०।८४।१०५~। एभ्यः पूर्ववत् तान्येव धनानि साध्यानि~।\\
 \end{sloppypar}
 
 \noindent \textbf{सूत्रम्~।}
@@ -5088,7 +5088,7 @@ $\frac{{\footnotesize{\hbox{१००}}}}{{\footnotesize{\hbox{१}}}} ~~~~\frac
 दत्तं समाः स्युरिह कौ क्रयविक्रयौ च~॥}}
 \end{quote}
  
- न्यासः~। $\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{२}}}}$\,।\,$\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{३}}}}$\,।\,$\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{४}}}}$\,।\,$\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{५}}}}$\,। शेषार्घः \,$\frac{{\footnotesize{\hbox{५}}}}{{\footnotesize{\hbox{४}}}}$\,। अत्र करणम्~। सर्वैश्छेदैः शुद्ध्यति यथा तथा कल्पित इष्टराशिः शुद्धाख्यः ६०~। इष्टः १ युतः ६१ \hyperref[2.38]{'चरमविक्रयहारनिघ्न'} इति चरमविक्रय \,$\frac{{\footnotesize{\hbox{५}}}}{{\footnotesize{\hbox{४}}}}$\, अस्य हारेणानेन ४ हतो जातो विक्रयः २४४~। अथायम् २४४~। चरमार्घेण \,$\frac{{\footnotesize{\hbox{४}}}}{{\footnotesize{\hbox{५}}}}$\, गुणितः ३०५ निरेकः ३०४ जातं समधनप्रमाणम् ३०४~। एतच्छुद्धेन ६० चरमार्घहरेण च ४ गुणितं जातः क्रयार्घः ७२९६०~। 
+ न्यासः~। $\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{२}}}}$\,।\,$\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{३}}}}$\,।\,$\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{४}}}}$\,।\,$\frac{{\footnotesize{\hbox{१}}}}{{\footnotesize{\hbox{५}}}}$\,। शेषार्घः \,$\frac{{\footnotesize{\hbox{५}}}}{{\footnotesize{\hbox{४}}}}$\,। अत्र करणम्~। सर्वैश्छेदैः शुद्ध्यति यथा तथा कल्पित इष्टराशिः शुद्धाख्यः ६०~। इष्टः १ युतः ६१ \hyperref[2.38]\{'चरमविक्रयहारनिघ्न'} इति चरमविक्रय \,$\frac{{\footnotesize{\hbox{५}}}}{{\footnotesize{\hbox{४}}}}$\, अस्य हारेणानेन ४ हतो जातो विक्रयः २४४~। अथायम् २४४~। चरमार्घेण \,$\frac{{\footnotesize{\hbox{४}}}}{{\footnotesize{\hbox{५}}}}$\, गुणितः ३०५ निरेकः ३०४ जातं समधनप्रमाणम् ३०४~। एतच्छुद्धेन ६० चरमार्घहरेण च ४ गुणितं जातः क्रयार्घः ७२९६०~। 
 \vspace{2mm}
 
 द्विकेनेष्टेन जातौ क्रयविक्रयौ ७४१६०।२४८~। त्रिकेण क्रयविक्रयौ ७५३६०।२५२~। \\
@@ -5217,7 +5217,7 @@ $\frac{{\footnotesize{\hbox{१००}}}}{{\footnotesize{\hbox{१}}}} ~~~~\frac
 \end{tikzpicture}
 \end{minipage} 
 \hfill
-\begin{minipage}[c]{0.7\textwidth} 
+\begin{minipage}[c]\{0.7\textwidth} 
 ततः क्षरणमानम् $=$ क्ष $=$ द्र $-$ शे~। अध्वपरिमाणम् $=$ अ, भाटकमानम् $=$ भा~। अथ अध्वपरिमाणम् $=$ अक, द्रव्यपरिमाणम् $=$ अग तदा अग.अक, क्षेत्रफलरूपकर्मणो भाटकमानम् $=$ भा~। अथ तदीयकर्ममानं च\, अ क घ ग\, क्षेत्रफलरूपम्~। यत्र कघ $=$ शेषद्रव्यमानम्~। अस्य क्षेत्रफलम्
 \vspace{2mm}
 \end{minipage}  
@@ -5252,7 +5252,7 @@ $\frac{{\footnotesize{\hbox{१००}}}}{{\footnotesize{\hbox{१}}}} ~~~~\frac
 शेषं पलं च षष्टिः किं देयं भाटकं कथय~॥}}
 \end{quote}
 
-न्यासः~। १०।३००।९~। शेषम् ६०~। स्कन्नम्$^{\hyperref[F Ex 2.47]{{\scriptsize{\star}}}}$ २४०~। गलिततैलार्धम् १२०~। शेषेण ६० युतम् १८०~। अस्य भाटकं पञ्चराशिकेन\textendash \begin{small}\begin{tabular}{c|c}
+न्यासः~। १०।३००।९~। शेषम् ६०~। स्कन्नम्$^{\hyperref[F Ex 2.47]\{{\scriptsize{\star}}}}$ २४०~। गलिततैलार्धम् १२०~। शेषेण ६० युतम् १८०~। अस्य भाटकं पञ्चराशिकेन\textendash \begin{small}\begin{tabular}{c|c}
 १० & १० \\
 ३०० & १८०\\
 ९ & 
@@ -5293,7 +5293,7 @@ $\frac{{\footnotesize{\hbox{१००}}}}{{\footnotesize{\hbox{१}}}} ~~~~\frac
 १२ & ३ \\
 १०० & १००\\
 ३७ & ०
-\end{tabular}\end{small} जातान्यन्तर्भाटके मातुलिङ्गफलानि १०~। अत्र करणम्~। योज-नानि ३ प्रमाणयोजनेभ्यः १२ अपास्य शेषं गम्ययोजनानि ९~। अध्वप्रमाणेन १२ भाण्डं १०० गुणितं १२०० गम्ययोजनै\textendash \,९\textendash \,र्भक्तं\, $\frac{{\footnotesize{\hbox{४००}}}}{{\footnotesize{\hbox{३}}}}$\, अयं योगः~। अस्मात्\, $\frac{{\footnotesize{\hbox{४००}}}}{{\footnotesize{\hbox{३}}}}$\, भाण्ड\textendash \,१००\textendash \,मपास्य शेषम्\, $\frac{{\footnotesize{\hbox{१००}}}}{{\footnotesize{\hbox{३}}}}$\, एतद्भाटकेनानेन ३७ गुणितं जातो घातः\, $\frac{{\footnotesize{\hbox{३७००}}}}{{\footnotesize{\hbox{३}}}}$~। एवं जातौ योगघातौ\, $\frac{{\footnotesize{\hbox{४००}}}}{{\footnotesize{\hbox{३}}}}$\,।\, $\frac{{\footnotesize{\hbox{३७००}}}}{{\footnotesize{\hbox{३}}}}$~। \hyperref[1.35]{योगकृतेश्चतुराहतघातोनायाः पदं विवरम्'} इति जातं विवरम्\, $\frac{{\footnotesize{\hbox{३४०}}}}{{\footnotesize{\hbox{३}}}}$\,~। सङ्क्रमणेन जातौ राशी\, $\frac{{\footnotesize{\hbox{३७०}}}}{{\footnotesize{\hbox{३}}}}$\,।१०~। अनयोरल्पं ग्राह्यम्~। \\
+\end{tabular}\end{small} जातान्यन्तर्भाटके मातुलिङ्गफलानि १०~। अत्र करणम्~। योज-नानि ३ प्रमाणयोजनेभ्यः १२ अपास्य शेषं गम्ययोजनानि ९~। अध्वप्रमाणेन १२ भाण्डं १०० गुणितं १२०० गम्ययोजनै\textendash \,९\textendash \,र्भक्तं\, $\frac{{\footnotesize{\hbox{४००}}}}{{\footnotesize{\hbox{३}}}}$\, अयं योगः~। अस्मात्\, $\frac{{\footnotesize{\hbox{४००}}}}{{\footnotesize{\hbox{३}}}}$\, भाण्ड\textendash \,१००\textendash \,मपास्य शेषम्\, $\frac{{\footnotesize{\hbox{१००}}}}{{\footnotesize{\hbox{३}}}}$\, एतद्भाटकेनानेन ३७ गुणितं जातो घातः\, $\frac{{\footnotesize{\hbox{३७००}}}}{{\footnotesize{\hbox{३}}}}$~। एवं जातौ योगघातौ\, $\frac{{\footnotesize{\hbox{४००}}}}{{\footnotesize{\hbox{३}}}}$\,।\, $\frac{{\footnotesize{\hbox{३७००}}}}{{\footnotesize{\hbox{३}}}}$~। \hyperref[1.35]\{योगकृतेश्चतुराहतघातोनायाः पदं विवरम्'} इति जातं विवरम्\, $\frac{{\footnotesize{\hbox{३४०}}}}{{\footnotesize{\hbox{३}}}}$\,~। सङ्क्रमणेन जातौ राशी\, $\frac{{\footnotesize{\hbox{३७०}}}}{{\footnotesize{\hbox{३}}}}$\,।१०~। अनयोरल्पं ग्राह्यम्~। \\
 \end{sloppypar}
 
 \noindent \textbf{सत्यानृते सूत्रम्~।}
@@ -5587,11 +5587,11 @@ $\frac{{\footnotesize{\hbox{१००}}}}{{\footnotesize{\hbox{१}}}} ~~~~\frac
 अत्र करणम्~। तत्र प्रथमस्यादिर्द्वयम् २ उत्तरश्चतुष्टयं ४ कल्पितम्~। आ २, उ ४, ग ०~। पुरतो दिनानि ८~। द्वितीयस्य आ ०~। उ २ गच्छोऽभीष्टः कल्पितः ४~। पुरोगदितदिनयुतो जातः प्रथमस्य गच्छः १२~। न्यासः~। आ २, उ ४, ग १२~। अस्य गणितम् २८८~। एतत्प्रथमसङ्गमे द्वितीयस्य गणितम्~। अथ प्राग्वद्द्वितीयस्यादिः ६९~। प्रथमस्य~पदचयघातो मुखयुतः ५०~। द्वितीयस्य पदचयघातो मुखयुतः ७७~। एतावादी कल्पितौ \begin{small}\begin{tabular}{l|}
 आ ५० उ ४ ग ० \\
 आ ७७ उ २ ग ०
-\end{tabular}\end{small}\; \hyperref[3.6]{'तन्मुखविवरे'} इत्यादिना जातः प्रथमसङ्गमादग्रतो द्वितीयसङ्गमकालो दिवसाः २८~। एतत्पूर्वगच्छयोरेतयोः १२।४ पृथक् पृथक् संयोज्य जातौ गच्छौ ४०।३२ समानि पथिकयोर्योजनानि ३२००~। \\
+\end{tabular}\end{small}\; \hyperref[3.6]\{'तन्मुखविवरे'} इत्यादिना जातः प्रथमसङ्गमादग्रतो द्वितीयसङ्गमकालो दिवसाः २८~। एतत्पूर्वगच्छयोरेतयोः १२।४ पृथक् पृथक् संयोज्य जातौ गच्छौ ४०।३२ समानि पथिकयोर्योजनानि ३२००~। \\
 
 अथ द्वितीयसमागमकालश्चेदृणगतस्तदा गच्छाभ्यां संशोध्य शेषं प्रथमसमागमकालः स्यात्~। तद्यथा\textendash \\
 
-तस्मिन्नेवोदाहरणे द्वितीयस्य कल्पितो गच्छः षोडशमितः १६ पुरतो दिनयुतोऽयं गम्यस्य गच्छः २४~। एवं जातः प्रथमः~। आ २, उ ४, ग २४~। द्वितीयः आ ०, उ २, ग १६~। प्रथमस्य गणितम् ११५२~। अतो द्वितीयस्यादिः ५७~। \hyperref[3.7]{'पदचयघातौ समुखौ'} इत्यादिना न्यासः~। \begin{small}\begin{tabular}{l|}
+तस्मिन्नेवोदाहरणे द्वितीयस्य कल्पितो गच्छः षोडशमितः १६ पुरतो दिनयुतोऽयं गम्यस्य गच्छः २४~। एवं जातः प्रथमः~। आ २, उ ४, ग २४~। द्वितीयः आ ०, उ २, ग १६~। प्रथमस्य गणितम् ११५२~। अतो द्वितीयस्यादिः ५७~। \hyperref[3.7]\{'पदचयघातौ समुखौ'} इत्यादिना न्यासः~। \begin{small}\begin{tabular}{l|}
 आ ९८ उ ४ ग ० \\
 आ ८९ उ २ ग ०
 \end{tabular}\end{small}\; अत्रैको बृहदाद्यल्प इत्यस्मिन्नुपलक्षणं न दृश्यते यतोऽष्टनवतिम् एकोननवतेर्विशोध्य शेषम् ९ं~। एतच्च पददलवियोगेनानेन १ भक्तं लब्धं ९ं सरूपकमिति ऋणत्वाल्लब्धस्यैकोनम् ८ं~।
@@ -6444,7 +6444,7 @@ No.\,12\textendash  & Isvara\, pratyabhijna\, karikas of Utpala\, with\, the\, V
 \vspace{-3mm}
 
 \begin{center}
-\line(4,0){70}
+\line(4,0)\{70}
 \end{center}
 
 \newpage
@@ -6649,7 +6649,7 @@ Edited by
 \end{sloppypar}
 
 \begin{center}
-\line(4,0){70}
+\line(4,0)\{70}
 \end{center}
 
 \newpage

@@ -5,29 +5,29 @@ unicode_script = "devanagari"
 
 [[TODO: Proofread]]
 
-\documentclass[11pt, openany]{book}
-\usepackage[text={4.65in,7.45in}, centering, includefoot]{geometry}
+\documentclass[11pt, openany]\{book}
+\usepackage[text={4.65in,7.45in}, centering, includefoot]\{geometry}
 
-\usepackage[table, x11names]{xcolor}
+\usepackage[table, x11names]\{xcolor}
 
 \usepackage{fontspec,realscripts}
 \usepackage{polyglossia}
 \usepackage{pfnote}
 \setdefaultlanguage{sanskrit}
 \setotherlanguage{english}
-\defaultfontfeatures[Scale=MatchUppercase]{Ligatures=TeX}
+\defaultfontfeatures[Scale=MatchUppercase]\{Ligatures=TeX}
 \usepackage{ulem}
 
-\newfontfamily\sanskritfont[Script=Devanagari, Scale=0.9]{Shobhika}
-\newfontfamily\englishfont[Language=English, Script=Latin]{Times New Roman}
+\newfontfamily\sanskritfont[Script=Devanagari, Scale=0.9]\{Shobhika}
+\newfontfamily\englishfont[Language=English, Script=Latin]\{Times New Roman}
 
-\newfontfamily\bq[Script=Devanagari, Scale=1, Color=violet]{Shobhika-Regular}
-\newfontfamily\bt[Script=Devanagari]{Shobhika-Bold}
-\newfontfamily\bs[Script=Devanagari, Scale=1.1, Color=purple]{Shobhika-Bold}
-\newfontfamily\qt[Script=Devanagari, Scale=0.9, Color=violet]{Shobhika-Regular}
-\newfontfamily\bqt[Script=Devanagari, Scale=1.1, Color=red]{Shobhika-Bold}
-\newfontfamily\s[Script=Devanagari, Scale=0.9]{Shobhika-Regular}
-\newcommand{\devanagarinumeral}[1]{%
+\newfontfamily\bq[Script=Devanagari, Scale=1, Color=violet]\{Shobhika-Regular}
+\newfontfamily\bt[Script=Devanagari]\{Shobhika-Bold}
+\newfontfamily\bs[Script=Devanagari, Scale=1.1, Color=purple]\{Shobhika-Bold}
+\newfontfamily\qt[Script=Devanagari, Scale=0.9, Color=violet]\{Shobhika-Regular}
+\newfontfamily\bqt[Script=Devanagari, Scale=1.1, Color=red]\{Shobhika-Bold}
+\newfontfamily\s[Script=Devanagari, Scale=0.9]\{Shobhika-Regular}
+\newcommand{\devanagarinumeral}[1]\{%
 	\devanagaridigits{\number\csname c@#1\endcsname}}
 \XeTeXgenerateactualtext=1
 \usepackage{enumerate}
@@ -35,7 +35,7 @@ unicode_script = "devanagari"
 \usepackage{multicol}
 \usepackage{ragged2e}
 \usepackage{multirow}
-\usepackage[symbol]{footmisc}
+\usepackage[symbol]\{footmisc}
 \usepackage{fancyhdr}
 \renewcommand{\headrulewidth}{0pt}
 \pagestyle{fancy}
@@ -146,19 +146,19 @@ BENARES, 20-10-1942 & &
 
 \begin{longtable}{llr||rlr}
 \textbf{क्र.} & \textbf{अध्यायः} & \textbf{पृ.} & \textbf{क्र.} & \textbf{अध्यायः} & \textbf{पृ.} \\
-४~~~ & \hyperref[ch4]{क्षेत्रव्यवहारः} & २ & ~~~१० & \hyperref[ch10]{वर्गप्रकृतिः} & २३२ \\
-५ & \hyperref[ch5]{खातव्यवहारः} & १९२ & ११ & \hyperref[ch11]{भागादानम्} & २४५ \\
-६ & \hyperref[ch6]{चितिव्यवहारः} & २०० & १२ & \hyperref[ch12]{अंशावतारः} & २५६ \\
-७ & \hyperref[ch7]{राशिव्यवहारः}~~~ & २०३ & १३ & \hyperref[ch13]{अङ्कपाशः} & २८६ \\
-८ & \hyperref[ch8]{छायाव्यवहारः} & २०६ & १४ & \hyperref[ch14]{भद्रगणितम्}~~~ & ३५३ \\
-९ & \hyperref[ch9]{कुट्टकः} & २१३ &  & \hyperref[ch15]{ग्रन्थसमाप्तिः} & ४१०
+४~~~ & \hyperref[ch4]\{क्षेत्रव्यवहारः} & २ & ~~~१० & \hyperref[ch10]\{वर्गप्रकृतिः} & २३२ \\
+५ & \hyperref[ch5]\{खातव्यवहारः} & १९२ & ११ & \hyperref[ch11]\{भागादानम्} & २४५ \\
+६ & \hyperref[ch6]\{चितिव्यवहारः} & २०० & १२ & \hyperref[ch12]\{अंशावतारः} & २५६ \\
+७ & \hyperref[ch7]\{राशिव्यवहारः}~~~ & २०३ & १३ & \hyperref[ch13]\{अङ्कपाशः} & २८६ \\
+८ & \hyperref[ch8]\{छायाव्यवहारः} & २०६ & १४ & \hyperref[ch14]\{भद्रगणितम्}~~~ & ३५३ \\
+९ & \hyperref[ch9]\{कुट्टकः} & २१३ &  & \hyperref[ch15]\{ग्रन्थसमाप्तिः} & ४१०
 \end{longtable}
 
 \newpage
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{center}
 {\Large \textbf{INTRODUCTION}}\renewcommand{\thefootnote}{\fnsymbol{footnote}}
-\footnote[1]{This introduction was published as an article in the Sarasvati 
+\footnote[1]\{This introduction was published as an article in the Sarasvati 
 Bhavan studies, Vol. IV. pp. 89-107. It is reproduced here with slight
 modifications in the interest of those readers who had no opportunity
 to go through it. Ed.}
@@ -212,7 +212,7 @@ readers. \\
 \thispagestyle{empty}
 
 \newpage%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\fancyhead[C]{(~\thepage~)}
+\fancyhead[C]\{(~\thepage~)}
 \cfoot{}
 \pagenumbering{roman}
 \setcounter{page}{2}
@@ -230,7 +230,7 @@ be यत्र. Hence, instead of the reading नियतं नियतं I
 \begin{quote}
 \qt
         अथ गणकानन्दकरं संक्षेपादङ्कपाशकं वक्ष्ये~। \\
- निपतन्ति यत्र मत्सरवन्तो दुष्टाः कुगणका ये~॥~\renewcommand{\thefootnote}{\fnsymbol{footnote}}\footnote[2]{This very reading appears in a Ms. of Gaṇitakaumudī recently 
+ निपतन्ति यत्र मत्सरवन्तो दुष्टाः कुगणका ये~॥~\renewcommand{\thefootnote}{\fnsymbol{footnote}}\footnote[2]\{This very reading appears in a Ms. of Gaṇitakaumudī recently 
 acquired for the Sarasvati Bhavan Library (No. R. 1465). }
 \end{quote}
  
@@ -367,7 +367,7 @@ suggest the following reading.
  यावत्सप्तकुलाचलाः क्षितितले यावच्च सप्तार्णवाः\\
  यावत्सूर्यमुखा ग्रहाश्च गगने यावद्ध्रुवस्तारकाः~। \\
  स्थेयात्तावदियं सदोदितवती श्रीकौमुदी कौमुदी\textendash\\
- पूरस्वच्छयशःप्रवाहसुभगा नारायणेन्दोः स्तुता\renewcommand{\thefootnote}{\fnsymbol{footnote}}\footnote[1]{Or it may be read as स्रुता~। }~॥     
+ पूरस्वच्छयशःप्रवाहसुभगा नारायणेन्दोः स्तुता\renewcommand{\thefootnote}{\fnsymbol{footnote}}\footnote[1]\{Or it may be read as स्रुता~। }~॥     
 \end{quote}
 \newpage%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -1144,7 +1144,7 @@ and Recreations.
 \newpage
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \pagestyle{fancy}
-\fancyhead[C]{(~\thepage~)}
+\fancyhead[C]\{(~\thepage~)}
 \renewcommand{\thepage}{\devanagarinumeral{page}}
 \setcounter{page}{2}
 \cfoot{}
@@ -1235,7 +1235,7 @@ and Recreations.
 \setcounter{footnote}{0}
  \begin{figure}[h!]
     \centering
-    \includegraphics[width=90mm]{graphics/capture1.png}
+    \includegraphics[width=90mm]\{graphics/capture1.png}
 \end{figure}
 
 \textbf{उदाहरणम्~। }
@@ -1251,7 +1251,7 @@ and Recreations.
  
 \begin{figure}[h!]
     \centering
-    \includegraphics[width=110mm]{graphics/capture2.png}
+    \includegraphics[width=110mm]\{graphics/capture2.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -1279,7 +1279,7 @@ and Recreations.
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[width=110mm]{graphics/capture3.png}
+    \includegraphics[width=110mm]\{graphics/capture3.png}
 \end{figure}
 
  जातानि स्थूलफलानि ७२~। ६०~। ९५~। \\
@@ -1363,7 +1363,7 @@ and Recreations.
  
 \begin{figure}[h!]
     \centering
-    \includegraphics[width=35mm]{graphics/capture5.png}
+    \includegraphics[width=35mm]\{graphics/capture5.png}
 \end{figure}
 
  जातः परिधिः ६०~। गणितम् ३१२~। ( वृतिरिति परिधिः )
@@ -1402,7 +1402,7 @@ and Recreations.
     \footnote{अत्रोपपत्तिः~। कल्पते अ च क ग\textendash वृत्ते~ क घ ग $=$ जीवा~। 
 के अ $=$ वृत्तव्यासार्धम् $=$ त्रि~। 
 \begin{center}
-    \includegraphics[scale=0.6]{graphics/capture6.png}
+    \includegraphics[scale=0.6]\{graphics/capture6.png}
 \end{center}
 
 अ घ $=$ शरः~। अ ज क $=$ पूर्णज्या~। च ज के रेखा पूर्णज्यार्धकारिणी~। च ज $=$ पूर्णज्यार्धे लम्बः~। अ क घ, अ ज के\; त्रिभुजयोः साजात्यात्\, के ज $= \dfrac{\mbox{क घ\,.\,के अ}}{\mbox{अ क}} = \dfrac{\dfrac{\mbox{जी.त्रि}}{\mbox{२}}}{\mbox{पू}}$; च ज $=$ के च $-$ के ज
@@ -1450,7 +1450,7 @@ $= \dfrac{\mbox{श.जी}}{\mbox{२}} + \mbox{त्रि} \left(\mbox{प�
  
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture7.png}
+    \includegraphics[scale=0.8]\{graphics/capture7.png}
 \captionsetup{labelformat=empty}
 \end{figure}
  \vspace{-4mm}
@@ -1483,7 +1483,7 @@ $= \dfrac{\mbox{श.जी}}{\mbox{२}} + \mbox{त्रि} \left(\mbox{प�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture8.png}
+    \includegraphics[scale=0.8]\{graphics/capture8.png}
 \captionsetup{labelformat=empty}
 \end{figure}
  \vspace{-4mm}
@@ -1504,7 +1504,7 @@ $= \dfrac{\mbox{श.जी}}{\mbox{२}} + \mbox{त्रि} \left(\mbox{प�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.7]{graphics/capture9.png}
+    \includegraphics[scale=0.7]\{graphics/capture9.png}
 \end{figure}
 
  बालेन्दुलम्बः ३ अस्य कृते त्रिभुजे द्वे जाते फले 
@@ -1517,7 +1517,7 @@ $= \dfrac{\mbox{श.जी}}{\mbox{२}} + \mbox{त्रि} \left(\mbox{प�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.7]{graphics/capture10.png}
+    \includegraphics[scale=0.7]\{graphics/capture10.png}
 \end{figure}
 
  अस्य कृते त्रिभुजे द्वे जाते फले ९०~। ९०~। अनयोर्योगो
@@ -1532,7 +1532,7 @@ $= \dfrac{\mbox{श.जी}}{\mbox{२}} + \mbox{त्रि} \left(\mbox{प�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.7]{graphics/capture11.png}
+    \includegraphics[scale=0.7]\{graphics/capture11.png}
 \captionsetup{labelformat=empty}
 \end{figure}
 \vspace{-4mm}
@@ -1557,7 +1557,7 @@ $= \dfrac{\mbox{श.जी}}{\mbox{२}} + \mbox{त्रि} \left(\mbox{प�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture12.png}
+    \includegraphics[scale=0.8]\{graphics/capture12.png}
 \end{figure}
 
 \vspace{-2mm}
@@ -1569,7 +1569,7 @@ $= \dfrac{\mbox{श.जी}}{\mbox{२}} + \mbox{त्रि} \left(\mbox{प�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture13.png}
+    \includegraphics[scale=0.8]\{graphics/capture13.png}
 \captionsetup{labelformat=empty}
 \end{figure}
 \vspace{-2mm}
@@ -1579,7 +1579,7 @@ $= \dfrac{\mbox{श.जी}}{\mbox{२}} + \mbox{त्रि} \left(\mbox{प�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture14.png}
+    \includegraphics[scale=0.8]\{graphics/capture14.png}
 \captionsetup{labelformat=empty}
 \end{figure}
 \vspace{-2mm}
@@ -1593,7 +1593,7 @@ $= \dfrac{\mbox{श.जी}}{\mbox{२}} + \mbox{त्रि} \left(\mbox{प�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture15.png}
+    \includegraphics[scale=0.8]\{graphics/capture15.png}
 \captionsetup{labelformat=empty}
 \end{figure}
 \vspace{-2mm}
@@ -1604,7 +1604,7 @@ $= \dfrac{\mbox{श.जी}}{\mbox{२}} + \mbox{त्रि} \left(\mbox{प�
  न्यासः~। 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture16.png}
+    \includegraphics[scale=0.8]\{graphics/capture16.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -1661,7 +1661,7 @@ $= \dfrac{\mbox{श.जी}}{\mbox{२}} + \mbox{त्रि} \left(\mbox{प�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture17.png}
+    \includegraphics[scale=0.8]\{graphics/capture17.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -1673,7 +1673,7 @@ $= \dfrac{\mbox{श.जी}}{\mbox{२}} + \mbox{त्रि} \left(\mbox{प�
     \bs 
     \footnote{त्रिभुजे रश्मित्रयम्~। चतुर्भुजे रश्मिचतुष्टयम्~। एवं प्रतिक्षेत्रं भुजसङ्ख्यासमं रश्मिमानम्~। समत्रिभुजे प्रथमं रूपसमा
 भुजाः कल्पिताः~। तदा भुजप्रतिभुजयोगः $=$ र$-$१, अन्यभुजः 
-$= \dfrac{\mbox{र}}{\mbox{३}}$~। '\hyperref[4.8]{प्रतिभुजभुजतद्युतिदले}' इत्यादि ८ सूत्रेण त्रिभुजस्य
+$= \dfrac{\mbox{र}}{\mbox{३}}$~। '\hyperref[4.8]\{प्रतिभुजभुजतद्युतिदले}' इत्यादि ८ सूत्रेण त्रिभुजस्य
 स्थूलं फलम् $= \dfrac{\mbox{र} - \mbox{१}}{\mbox{२}} \times \dfrac{\mbox{र}}{\mbox{६}} = \dfrac{\mbox{र}^{\text{२}} - \mbox{र}}{\mbox{६}}$~। ततो रेखागणितषष्ठाध्यायेन यस्य समत्रिभुजस्य भुजमानम् $=$ भु, तस्य फलम्
 $= \mbox{भु}^{\text{२}} \dfrac{\mbox{र}^{\text{२}} - \mbox{र}}{\mbox{१२}}$~। अतस्त्रिभुजफलानयनमुपपद्यते~। 
 वर्गक्षेत्रे रूपतुल्यभुजे भुजत्रययोगः $=$ र$-$१~। एकभुजमानम्
@@ -1681,7 +1681,7 @@ $= \dfrac{\mbox{र} - \mbox{१}}{\mbox{३}} ,\ \dfrac{\mbox{र}}{\mbox{४}}
 \vspace{-6mm}
 
 \begin{center}
-    \includegraphics[scale=0.7]{graphics/capture18.png}
+    \includegraphics[scale=0.7]\{graphics/capture18.png}
 \end{center}
 \vspace{-4mm}
 
@@ -1702,7 +1702,7 @@ $= \dfrac{\mbox{र} - \mbox{१}}{\mbox{३}} ,\ \dfrac{\mbox{र}}{\mbox{४}}
  
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture19.png}
+    \includegraphics[scale=0.8]\{graphics/capture19.png}
 \end{figure}
  \vspace{-2mm}
 
@@ -1806,7 +1806,7 @@ $= \dfrac{(\mbox{र} - \mbox{१})\,\mbox{र}^{\text{२}} \times \mbox{भु
  
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.65]{graphics/capture20.png}
+    \includegraphics[scale=0.65]\{graphics/capture20.png}
     \captionsetup{labelformat=empty}
 \end{figure}
  \vspace{-2mm}
@@ -1846,7 +1846,7 @@ $\dfrac{\mbox{फ} \times \mbox{४}}{\mbox{३}} = \mbox{व्या}^{\text{�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture21.png}
+    \includegraphics[scale=0.8]\{graphics/capture21.png}
     \captionsetup{labelformat=empty}
 \end{figure}
  \vspace{-4mm}
@@ -1900,7 +1900,7 @@ $\dfrac{\mbox{फ} \times \mbox{४}}{\mbox{३}} = \mbox{व्या}^{\text{�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture22.png}
+    \includegraphics[scale=0.8]\{graphics/capture22.png}
 \end{figure}
 \vspace{-6mm}
 
@@ -1935,7 +1935,7 @@ $\dfrac{\mbox{फ} \times \mbox{४}}{\mbox{३}} = \mbox{व्या}^{\text{�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.7]{graphics/capture23.png}
+    \includegraphics[scale=0.7]\{graphics/capture23.png}
 \end{figure}
 \vspace{2mm}
 
@@ -1984,7 +1984,7 @@ $\dfrac{\mbox{फ} \times \mbox{४}}{\mbox{३}} = \mbox{व्या}^{\text{�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.7]{graphics/capture24.png}
+    \includegraphics[scale=0.7]\{graphics/capture24.png}
 \end{figure}
 
  \textbf{अपि च~।} 
@@ -2005,7 +2005,7 @@ $\dfrac{\mbox{फ} \times \mbox{४}}{\mbox{३}} = \mbox{व्या}^{\text{�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.7]{graphics/capture25.png}
+    \includegraphics[scale=0.7]\{graphics/capture25.png}
 \end{figure}
 
 \newpage
@@ -2085,7 +2085,7 @@ $\dfrac{\mbox{फ} \times \mbox{४}}{\mbox{३}} = \mbox{व्या}^{\text{�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture26.png}
+    \includegraphics[scale=0.8]\{graphics/capture26.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -2112,7 +2112,7 @@ $\dfrac{\mbox{फ} \times \mbox{४}}{\mbox{३}} = \mbox{व्या}^{\text{�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture27.png}
+    \includegraphics[scale=0.8]\{graphics/capture27.png}
 \end{figure}
 \vspace{-3mm}
 
@@ -2146,12 +2146,12 @@ $\dfrac{\mbox{फ} \times \mbox{४}}{\mbox{३}} = \mbox{व्या}^{\text{�
  \begin{figure}[h!]
     \centering
   \captionsetup{labelformat=empty}
- \includegraphics[scale=0.8]{graphics/capture28.png}
+ \includegraphics[scale=0.8]\{graphics/capture28.png}
 \end{figure}
  \vspace{-2mm}
 
 \setcounter{footnote}{0}
- जाते स्थूलफले\footnote{अत्रास्याध्यायस्याष्टमसूत्रेण "\hyperref[4.8]{प्रतिभुजभुजतद्युतिदल}"
+ जाते स्थूलफले\footnote{अत्रास्याध्यायस्याष्टमसूत्रेण "\hyperref[4.8]\{प्रतिभुजभुजतद्युतिदल}"
 इत्यादिना 
  \vspace{2mm}
 
@@ -2219,7 +2219,7 @@ $=$ १८१ $\times$ १८० $=$ ३२५८०~।
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture29.png}
+    \includegraphics[scale=0.8]\{graphics/capture29.png}
      \captionsetup{labelformat=empty}
 \vspace{-2mm}
 \caption{आयतक्षेत्रदर्शनम्\hspace{2cm} जात्यत्र्यस्रदर्शनम्~।\hspace{-0.8cm} }
@@ -2277,11 +2277,11 @@ $=$ १८१ $\times$ १८० $=$ ३२५८०~।
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture30.png}
+    \includegraphics[scale=0.8]\{graphics/capture30.png}
 \end{figure}
 \vspace{-2mm}
 
- अत्र कोटिबाहुकृतियुतिः ७२~। अस्य मूलग्रहणेऽप्राप्तेऽमूलदत्वाज्जाता करणी ७२ इयं '\hyperref[4.31]{शतादिवर्गेण}'\textendash\ इति शतवर्गेण गुणिता 
+ अत्र कोटिबाहुकृतियुतिः ७२~। अस्य मूलग्रहणेऽप्राप्तेऽमूलदत्वाज्जाता करणी ७२ इयं '\hyperref[4.31]\{शतादिवर्गेण}'\textendash\ इति शतवर्गेण गुणिता 
 
 \newpage%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \noindent ७२०००० मूलम् ८४८~। अहरत्वाद्रूपहरघ्नशतेन भक्तं जातः 
@@ -2291,7 +2291,7 @@ $\mbox{८}\frac{\mbox{१२}}{\mbox{२५}}$~। \\
 दर्शनम्
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture31.png}
+    \includegraphics[scale=0.85]\{graphics/capture31.png}
 \end{figure}
 
 आदिशब्दात्\; सहस्रायुतादि । सहस्रवर्गेण\; गुणिते जातः कर्णः\; $\mbox{८}\frac{\mbox{९७}}{\mbox{२००}}$~। अयुतवर्गे गुणके कृते जातः कर्णः $\mbox{८}\frac{\mbox{२१३}}{\mbox{२५००}}$~। यावद्यावन्महति गुणके कृते तावत् तावदासन्नपदं भवति~।\\
@@ -2300,7 +2300,7 @@ $\mbox{८}\frac{\mbox{१२}}{\mbox{२५}}$~। \\
  अथ द्वितीयोदाहरणस्य न्यासः । अत्र जाता वर्गकरणी $\dfrac{\mbox{३५६}}{\mbox{९}}$ ।
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture32.png}
+    \includegraphics[scale=0.85]\{graphics/capture32.png}
 \end{figure}
 
 \noindent अस्मिन् राशौ छेदस्थितैर्नवभिः करणीत्वाच्छतवर्गेण च गुणितो
@@ -2311,7 +2311,7 @@ $\mbox{८}\frac{\mbox{१२}}{\mbox{२५}}$~। \\
 दर्शनम्
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture33.png}
+    \includegraphics[scale=0.85]\{graphics/capture33.png}
 \end{figure}
 \newpage
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -2347,7 +2347,7 @@ $\mbox{८}\frac{\mbox{१२}}{\mbox{२५}}$~। \\
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture34.png}
+    \includegraphics[scale=0.8]\{graphics/capture34.png}
 \end{figure}
 \newpage
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -2372,7 +2372,7 @@ $\mbox{८}\frac{\mbox{१२}}{\mbox{२५}}$~। \\
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture35.png}
+    \includegraphics[scale=0.85]\{graphics/capture35.png}
 \end{figure}
 
  \textbf{अथ कोटिकर्णान्तरे भुजे च दृष्टम् उदाहरणम्~।} 
@@ -2396,7 +2396,7 @@ $\mbox{८}\frac{\mbox{१२}}{\mbox{२५}}$~। \\
  न्यासः~। 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture36.png}
+    \includegraphics[scale=0.85]\{graphics/capture36.png}
 \end{figure}
 
  अत्र नालान्मग्नस्थानं भुजः ७ अस्य वर्गः कोटिकर्णवर्गान्तरम्
@@ -2426,7 +2426,7 @@ $\mbox{८}\frac{\mbox{१२}}{\mbox{२५}}$~। \\
 \blfootnote{\hspace{-4mm} आ का गा घा चतुर्भुजे आ घा $= \mbox{भु}_{\text{१}}$~। घा गा $= \mbox{भु}_{\text{२}}$~। 
 आ गा $=$ कर्णमानम् $=$ क~। आ स्थाने कोकः~। गा स्थाने कोकी,
 \begin{center}
-    \includegraphics[scale=0.8]{graphics/capture37.png}
+    \includegraphics[scale=0.8]\{graphics/capture37.png}
 \end{center}
 प्रातःकाले कोकी गा घा भुजे चलिता, इति कल्प्यते~। घा स्थानात् 
 आ गा कर्णोपरि घा मा लम्बः~। चा स्थाने च द्वयोर्युतिस्तदा
@@ -2458,7 +2458,7 @@ $\mbox{८}\frac{\mbox{१२}}{\mbox{२५}}$~। \\
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture38.png}
+    \includegraphics[scale=0.8]\{graphics/capture38.png}
 \end{figure}
 \vspace{-3mm}
 
@@ -2494,7 +2494,7 @@ $\mbox{८}\frac{\mbox{१२}}{\mbox{२५}}$~। \\
  न्यासः~। 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture39.png}
+    \includegraphics[scale=0.8]\{graphics/capture39.png}
 \end{figure}
 \newpage
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -2519,14 +2519,14 @@ $\mbox{८}\frac{\mbox{१२}}{\mbox{२५}}$~। \\
  \vspace{-2mm}
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture40.png}
+    \includegraphics[scale=0.8]\{graphics/capture40.png}
 \end{figure}
  \vspace{-2mm}
  
  अथ भुजयोगदलमित्यादिना जाता फलकरणी ४२१२०~। \\
  
  \vspace{-3mm}
- अत्र '\hyperref[4.34.1]{समलम्बे भूमुखयुतिदलहतलम्बफलं चतुर्बाहौ}' इति वक्ष्यमाणसूत्रेण सूक्ष्मफलम् १३२~। अस्य वर्गः फलकरणी १७४२४
+ अत्र '\hyperref[4.34.1]\{समलम्बे भूमुखयुतिदलहतलम्बफलं चतुर्बाहौ}' इति वक्ष्यमाणसूत्रेण सूक्ष्मफलम् १३२~। अस्य वर्गः फलकरणी १७४२४
 इयं पूर्वकरण्या सदृशी न स्यात्~। तस्मात् फले विसंवादः~। तयोः 
 फलयोरेतदेव १३२ ग्राह्यम्~। अन्यत्र ग्राह्यमनुपपन्नत्वात्~। \\
 
@@ -2535,7 +2535,7 @@ $\mbox{८}\frac{\mbox{१२}}{\mbox{२५}}$~। \\
 \newpage
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
- तद्यथा~। '\hyperref[4.38]{लम्बकृतिबाहुवर्गान्तरतो मूलं तदाबाधा}' इति
+ तद्यथा~। '\hyperref[4.38]\{लम्बकृतिबाहुवर्गान्तरतो मूलं तदाबाधा}' इति
 वक्ष्यमाणसूत्रेण लम्बभुजौ ८~। १७ अनयोः कृती ६४~। २८९ अनयोरन्तरम् २२५ अस्य मूलमाबाधा १५~। एतन्मित-भुजलम्बाभ्यामाभ्यां
 १०~। ८ जाताबाधा ६~। \\
 
@@ -2544,7 +2544,7 @@ $\mbox{८}\frac{\mbox{१२}}{\mbox{२५}}$~। \\
 \vspace{-2mm}
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture41.png}
+    \includegraphics[scale=0.8]\{graphics/capture41.png}
 \end{figure}
  \vspace{-2mm}
 
@@ -2579,7 +2579,7 @@ $\mbox{८}\frac{\mbox{१२}}{\mbox{२५}}$~। \\
  \vspace{-2mm}
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture42.png}
+    \includegraphics[scale=0.8]\{graphics/capture42.png}
 \end{figure}
  \vspace{-2mm}
 
@@ -2599,7 +2599,7 @@ $\mbox{८}\frac{\mbox{१२}}{\mbox{२५}}$~। \\
 \vspace{-2mm}
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture43.png}
+    \includegraphics[scale=0.8]\{graphics/capture43.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -2709,7 +2709,7 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
  
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture44.png}
+    \includegraphics[scale=0.8]\{graphics/capture44.png}
 \end{figure}
  \vspace{-2mm}
 
@@ -2731,13 +2731,13 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
 
 \vspace{-2mm}
  अत्र भुजयोः संयुतिः ३३~। वियुतिश्च ७~। अनयोर्घातः २३१~। 
-भूविभाजिता लब्धिः २१~। अनया '\hyperref[4.36]{भूमी रहिता}' इति विपरीतशोधनेन विशोध्य जाताल्पाबाधा ऋणम् ५~। महती धनम् १६~। 
-अत्र '\hyperref[4.38]{भुजवर्गात् स्वाबाधा}'\textendash\, इत्यल्पाबाधाया ऋणगतायाः ५
+भूविभाजिता लब्धिः २१~। अनया '\hyperref[4.36]\{भूमी रहिता}' इति विपरीतशोधनेन विशोध्य जाताल्पाबाधा ऋणम् ५~। महती धनम् १६~। 
+अत्र '\hyperref[4.38]\{भुजवर्गात् स्वाबाधा}'\textendash\, इत्यल्पाबाधाया ऋणगतायाः ५
 \newpage
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \setcounter{footnote}{0}
 
-\noindent '\hyperref[4.7]{ऋणधनयोश्च कृतिः स्वम्}' इति ऋणगताबाधावर्गो धनम् २५~। 
+\noindent '\hyperref[4.7]\{ऋणधनयोश्च कृतिः स्वम्}' इति ऋणगताबाधावर्गो धनम् २५~। 
 भुजवर्गादस्मात् १६९ अपास्य शेषं १४४~। अस्य मूलं लम्बः १२~। 
 अथ लम्बवर्गं भुजवर्गादपास्य शेषम् २५~। अस्य मूलम् ५~। 'स्वमूलं धनर्णं वा'\textendash\ इति ऋणम् ५ यतः क्षेत्रान्तर्वर्तिलम्बो न भवति~। \\
 
@@ -2749,11 +2749,11 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
     \centering
     % \captionsetup{labelformat=empty}
     %\caption{\bt अथ क्षेत्रदर्शनम्~।}
-    \includegraphics[scale=0.85]{graphics/capture45.png}
+    \includegraphics[scale=0.85]\{graphics/capture45.png}
 \end{figure}
 \vspace{-2mm}
 
- अत्र '\hyperref[4.39]{लम्बाहतमवनिदलम्}'\textendash\ इति क्षेत्रफलम् ६६~। \\
+ अत्र '\hyperref[4.39]\{लम्बाहतमवनिदलम्}'\textendash\ इति क्षेत्रफलम् ६६~। \\
 
 \setcounter{footnote}{0}
 \textbf{ अथ क्षेत्रलक्षणे सूत्रम्~। }
@@ -2788,10 +2788,10 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
     \centering
     % \captionsetup{labelformat=empty}
     %\caption{\bt अथ क्षेत्रदर्शनम्~।}
-    \includegraphics[scale=0.85]{graphics/capture46.png}
+    \includegraphics[scale=0.85]\{graphics/capture46.png}
 \end{figure}
 
- अत्र फलाभावः~। तावच्चतुरस्रे '\hyperref[4.33]{भुजयोगदलं चतुःस्थित}'मित्यादिना जातं करणीगतगणितम् १८४०~। \\
+ अत्र फलाभावः~। तावच्चतुरस्रे '\hyperref[4.33]\{भुजयोगदलं चतुःस्थित}'मित्यादिना जातं करणीगतगणितम् १८४०~। \\
 
 \vspace{-2mm}
  अत्र {\color{violet}श्रीधराचार्येण} लम्बाबाधाप्त्यै यदुपलक्षणमुक्तं तन्न~। 
@@ -2809,14 +2809,14 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
 
 \newpage
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\noindent फलाभावो न स्यात्~। अत एव तत्सूत्रं वृथा~। त्रिभुजे तु \renewcommand{\thefootnote}{\fnsymbol{footnote}}\footnote[1]{आचार्येणात्र भास्कराचार्यदूषणं वृथैवोक्तमृजुभुजक्षेत्रेण त्रिभुजस्यापि ग्रहणादिति स्फुटमेव गणित-विदाम्~।}भास्कराचार्येण नियमो न कृतः~। तस्यैव दूषणम्~। तथा हि~। 
+\noindent फलाभावो न स्यात्~। अत एव तत्सूत्रं वृथा~। त्रिभुजे तु \renewcommand{\thefootnote}{\fnsymbol{footnote}}\footnote[1]\{आचार्येणात्र भास्कराचार्यदूषणं वृथैवोक्तमृजुभुजक्षेत्रेण त्रिभुजस्यापि ग्रहणादिति स्फुटमेव गणित-विदाम्~।}भास्कराचार्येण नियमो न कृतः~। तस्यैव दूषणम्~। तथा हि~। 
 \vspace{-2mm}
 
 \begin{figure}[h!]
     \centering
     % \captionsetup{labelformat=empty}
     %\caption{\bt अथ क्षेत्रदर्शनम्~।}
-    \includegraphics[scale=0.85]{graphics/capture47.png}
+    \includegraphics[scale=0.85]\{graphics/capture47.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -2843,14 +2843,14 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
 ८~। लम्बगुणं भूम्यर्धमिति फलम् १०८~। \\
 
 \vspace{-2mm}
- मन्मतेन '\hyperref[4.38]{भुजवर्गात् स्वाबाधावर्गविहीनात् पदं लम्बः}' इति भुजवर्गौ ३६~। २२५ आभ्यामाबाधावर्गौ १००~। २८९~। अपास्य शेषमृणं
+ मन्मतेन '\hyperref[4.38]\{भुजवर्गात् स्वाबाधावर्गविहीनात् पदं लम्बः}' इति भुजवर्गौ ३६~। २२५ आभ्यामाबाधावर्गौ १००~। २८९~। अपास्य शेषमृणं
 ६४ आस्यावर्गत्वान्मूलं नास्तीत्यतः फलाभावः~। 
 \begin{figure}[h!]
     \centering
     \captionsetup{labelformat=empty}
     \caption{ चतुर्भुजरेखामात्रं क्षेत्रम्~।\hspace{3cm} त्रिभुजस्य रेखादर्शनम्~।\hspace{-2cm}}
     \vspace{-2mm}
-    \includegraphics[scale=0.85]{graphics/capture48.png}
+    \includegraphics[scale=0.85]\{graphics/capture48.png}
 \end{figure}
     \vspace{-2mm}
   
@@ -2914,7 +2914,7 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture49.png}
+    \includegraphics[scale=0.85]\{graphics/capture49.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -2923,7 +2923,7 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture50.png}
+    \includegraphics[scale=0.8]\{graphics/capture50.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -2938,11 +2938,11 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
    \captionsetup{labelformat=empty}
     \caption{क्षेत्रदर्शनम्~।}
 \vspace{-2mm}
-    \includegraphics[scale=0.8]{graphics/capture51.png}
+    \includegraphics[scale=0.8]\{graphics/capture51.png}
 \end{figure}
 \vspace{-2mm}
 
- एवं जातौ कर्णौ क ८४५० क ८४५०~। अथ '\hyperref[4.45]{समचतुरस्रायतयोर्भुजकोटिवधः फलम्}' इति जातं समश्रुतौ फलम् ४२२५~। \\
+ एवं जातौ कर्णौ क ८४५० क ८४५०~। अथ '\hyperref[4.45]\{समचतुरस्रायतयोर्भुजकोटिवधः फलम्}' इति जातं समश्रुतौ फलम् ४२२५~। \\
 \indent अथवात्र समचतुर्भुजक्षेत्रेऽष्टसप्ततिमितः कर्णः कल्पितः~। \\
 \indent अतो जातो द्वितीयः कर्णः १०४~। फलम् ४०५६~। \\
 \indent अथवा षट्षष्टिमितः कल्पित एकः कर्णः~। अतो जातो द्वितीयः 
@@ -2959,7 +2959,7 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
    \captionsetup{labelformat=empty}
     \caption{क्षेत्रदर्शनम्~।}
 \vspace{-2mm}
-    \includegraphics[scale=0.8]{graphics/capture52.png}
+    \includegraphics[scale=0.8]\{graphics/capture52.png}
 \end{figure}
 
 \newpage
@@ -3004,7 +3004,7 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
     \caption{क्षेत्रदर्शनम्~।}
 \vspace{-2mm}
 
-    \includegraphics[scale=0.8]{graphics/capture53.png}
+    \includegraphics[scale=0.8]\{graphics/capture53.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3016,7 +3016,7 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
  
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture54.png}
+    \includegraphics[scale=0.8]\{graphics/capture54.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3040,7 +3040,7 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
  
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.6]{graphics/capture54_1.png}
+    \includegraphics[scale=0.6]\{graphics/capture54_1.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3125,7 +3125,7 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.8]{graphics/capture55.png}
+    \includegraphics[scale=0.8]\{graphics/capture55.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3142,7 +3142,7 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
     \caption{द्वितीयक्षेत्रस्य न्यासः~।}
 \vspace{-2mm}
     
-    \includegraphics[scale=0.8]{graphics/capture56.png}
+    \includegraphics[scale=0.8]\{graphics/capture56.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3169,7 +3169,7 @@ $\mbox{५०}\frac{\mbox{७४}}{\mbox{१२५}}$~। $\mbox{८४}\frac{\m
     \caption{क्षेत्रदर्शनम्~।}
 \vspace{-2mm}
 
-    \includegraphics[scale=0.85]{graphics/capture57.png}
+    \includegraphics[scale=0.85]\{graphics/capture57.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3196,7 +3196,7 @@ $\frac{\mbox{३२५}}{\mbox{२४}}$~। \\
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture58.png}
+    \includegraphics[scale=0.85]\{graphics/capture58.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3229,7 +3229,7 @@ $\frac{\mbox{१२५}}{\mbox{६}}$~।
    \captionsetup{labelformat=empty}
   \caption{अस्य भुजमुखपरिवर्तने न्यासः~।}
 \vspace{-2mm}
-    \includegraphics[scale=0.85]{graphics/capture59.png}
+    \includegraphics[scale=0.85]\{graphics/capture59.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3240,7 +3240,7 @@ $\frac{\mbox{१२५}}{\mbox{६}}$~।
    \captionsetup{labelformat=empty}
   \caption{द्वितीयभुजपरिवर्तने कृते न्यासः~।}
 \vspace{-2mm}
-    \includegraphics[scale=0.85]{graphics/capture60.png}
+    \includegraphics[scale=0.85]\{graphics/capture60.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3261,7 +3261,7 @@ $\frac{\mbox{१२५}}{\mbox{६}}$~।
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture61.png}
+    \includegraphics[scale=0.85]\{graphics/capture61.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3295,7 +3295,7 @@ $\frac{\mbox{१२५}}{\mbox{६}}$~।
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture62.png}
+    \includegraphics[scale=0.85]\{graphics/capture62.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3304,7 +3304,7 @@ $\frac{\mbox{१२५}}{\mbox{६}}$~।
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture63.png}
+    \includegraphics[scale=0.85]\{graphics/capture63.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3313,7 +3313,7 @@ $\frac{\mbox{१२५}}{\mbox{६}}$~।
 
  \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture64.png}
+    \includegraphics[scale=0.85]\{graphics/capture64.png}
 \end{figure}
 \newpage
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -3330,7 +3330,7 @@ $\frac{\mbox{१२५}}{\mbox{६}}$~।
     \centering
   % \captionsetup{labelformat=empty}
   %\caption{द्वितीयभुजपरिवर्तने कृते न्यासः~।}
-    \includegraphics[scale=0.85]{graphics/capture65.png}
+    \includegraphics[scale=0.85]\{graphics/capture65.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3478,7 +3478,7 @@ $\frac{\mbox{५२५०}}{\mbox{११}}$~।
    \captionsetup{labelformat=empty}
   \caption{क्षेत्रदर्शनम्}
 \vspace{-2mm}
-    \includegraphics[scale=0.85]{graphics/capture66.png}
+    \includegraphics[scale=0.85]\{graphics/capture66.png}
 \end{figure}
 
  \textbf{सूत्रम्~।} 
@@ -3520,7 +3520,7 @@ $\frac{\mbox{५२५०}}{\mbox{११}}$~।
     \centering
   % \captionsetup{labelformat=empty}
  % \caption{क्षेत्रदर्शनम्}
-    \includegraphics[scale=0.85]{graphics/capture67.png}
+    \includegraphics[scale=0.85]\{graphics/capture67.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3535,7 +3535,7 @@ $\frac{\mbox{१३०००}}{\mbox{११}}$~। $\frac{\mbox{११२००}
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture68.png}
+    \includegraphics[scale=0.85]\{graphics/capture68.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3563,7 +3563,7 @@ $\frac{\mbox{७०५६}}{\mbox{१७}}$~। क्षेत्रदर्�
     \centering
   % \captionsetup{labelformat=empty}
  % \caption{क्षेत्रदर्शनम्}
-    \includegraphics[scale=0.85]{graphics/capture69.png}
+    \includegraphics[scale=0.85]\{graphics/capture69.png}
 \end{figure}
 \newpage
 %%%%%%%%%%%%%%%%%%
@@ -3581,7 +3581,7 @@ $\frac{\mbox{७०५६}}{\mbox{१७}}$~। क्षेत्रदर्�
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture70.png}
+    \includegraphics[scale=0.85]\{graphics/capture70.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3593,7 +3593,7 @@ $\frac{\mbox{७०५६}}{\mbox{१७}}$~। क्षेत्रदर्�
   \caption{\hspace{-0.8cm}उपरितनत्र्यस्रदर्शनम्~।\hspace{1.5cm} प्राक्चतुर्भुजक्षेत्रदर्शनम्~।}
 \vspace{-4mm}
 
-    \includegraphics[scale=0.85]{graphics/capture71.png}
+    \includegraphics[scale=0.85]\{graphics/capture71.png}
 \end{figure}
  
 \newpage
@@ -3605,7 +3605,7 @@ $\frac{\mbox{७०५६}}{\mbox{१७}}$~। क्षेत्रदर्�
   \caption{कर्णयोगादधरोर्ध्वपार्श्वत्र्यस्राणि चत्वारीणि~।}
 \vspace{-4mm}
 
-    \includegraphics[scale=0.85]{graphics/capture72.png}
+    \includegraphics[scale=0.85]\{graphics/capture72.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3629,7 +3629,7 @@ $\frac{\mbox{३६२८८००}}{\mbox{१७}}$~। मुखात् उ�
   \caption{\hspace{-5mm} सूचीक्षेत्रदर्शनम्~।}
 \vspace{-4mm}
 
-    \includegraphics[scale=0.85]{graphics/capture73.png}
+    \includegraphics[scale=0.85]\{graphics/capture73.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3664,7 +3664,7 @@ $\frac{\mbox{३६२८८००}}{\mbox{१७}}$~। मुखात् उ�
   \caption{क्षेत्रदर्शनम्~।}
 \vspace{-4mm}
 
-    \includegraphics[scale=0.85]{graphics/capture74.png}
+    \includegraphics[scale=0.85]\{graphics/capture74.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3676,7 +3676,7 @@ $\frac{\mbox{३६२८८००}}{\mbox{१७}}$~। मुखात् उ�
     \centering
   % \captionsetup{labelformat=empty}
  % \caption{क्षेत्रदर्शनम्~।}
-    \includegraphics[scale=0.85]{graphics/capture75.png}
+    \includegraphics[scale=0.85]\{graphics/capture75.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3688,7 +3688,7 @@ $\frac{\mbox{३६२८८००}}{\mbox{१७}}$~। मुखात् उ�
     \centering
  %  \captionsetup{labelformat=empty}
  % \caption{क्षेत्रदर्शनम्~।}
-    \includegraphics[scale=0.85]{graphics/capture76.png}
+    \includegraphics[scale=0.85]\{graphics/capture76.png}
 \end{figure}
 \newpage
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -3699,7 +3699,7 @@ $\frac{\mbox{३६२८८००}}{\mbox{१७}}$~। मुखात् उ�
  \caption{चतुरस्रभुजानुसारेणोर्द्ध्वाधरचतुरस्राणां दर्शनम्~।}
 \vspace{-1mm}
 
-    \includegraphics[scale=0.85]{graphics/capture77.png}
+    \includegraphics[scale=0.85]\{graphics/capture77.png}
 \end{figure}
 
  \textbf{सूत्रम्~।} 
@@ -3736,7 +3736,7 @@ $\frac{\mbox{३६२८८००}}{\mbox{१७}}$~। मुखात् उ�
     \centering
  %  \captionsetup{labelformat=empty}
  % \caption{क्षेत्रदर्शनम्~।}
-    \includegraphics[scale=0.85]{graphics/capture78.png}
+    \includegraphics[scale=0.85]\{graphics/capture78.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3786,7 +3786,7 @@ $\frac{\mbox{३६२८८००}}{\mbox{१७}}$~। मुखात् उ�
     \centering
  %  \captionsetup{labelformat=empty}
  % \caption{क्षेत्रदर्शनम्~।}
-    \includegraphics[scale=0.85]{graphics/capture79.png}
+    \includegraphics[scale=0.85]\{graphics/capture79.png}
 \end{figure}
  \vspace{-2mm}
 
@@ -3822,7 +3822,7 @@ $\mbox{के}_{\text{१}}$ल $=$
 \vspace{-4mm}
 
 \begin{center}
-    \includegraphics[scale=.8]{graphics/capture80.png}
+    \includegraphics[scale=.8]\{graphics/capture80.png}
 \end{center}
 \vspace{-2mm}
 
@@ -3872,7 +3872,7 @@ $\mbox{के}_{\text{१}}$ल $=$
     \centering
  %  \captionsetup{labelformat=empty}
  % \caption{क्षेत्रदर्शनम्~।}
-    \includegraphics[scale=0.85]{graphics/capture81.png}
+    \includegraphics[scale=0.85]\{graphics/capture81.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -3956,7 +3956,7 @@ $\mbox{के}_{\text{१}}$ल $=$
     \centering
  %  \captionsetup{labelformat=empty}
  % \caption{क्षेत्रदर्शनम्~।}
-    \includegraphics[scale=0.85]{graphics/capture82.png}
+    \includegraphics[scale=0.85]\{graphics/capture82.png}
 \end{figure}
  \vspace{-2mm}
 
@@ -4028,22 +4028,22 @@ $\mbox{२९५}\frac{\mbox{५}}{\mbox{१३}}$~। ३००~।
 
 \begin{figure}[h!]
      \centering
-     \begin{subfigure}[b]{0.3\textwidth}
+     \begin{subfigure}[b]\{0.3\textwidth}
          \centering
           \captionsetup{labelformat=empty}
-         \includegraphics[scale=0.85]{graphics/capture83'.png}
+         \includegraphics[scale=0.85]\{graphics/capture83'.png}
      \end{subfigure}
      \hfill
-     \begin{subfigure}[b]{0.3\textwidth}
+     \begin{subfigure}[b]\{0.3\textwidth}
          \centering
         \captionsetup{labelformat=empty}
-         \includegraphics[scale=0.85]{graphics/capture83''.png}
+         \includegraphics[scale=0.85]\{graphics/capture83''.png}
      \end{subfigure}
      \hfill
-     \begin{subfigure}[b]{0.3\textwidth}
+     \begin{subfigure}[b]\{0.3\textwidth}
          \centering
        \captionsetup{labelformat=empty}
-         \includegraphics[scale=0.85]{graphics/capture83'''.png}
+         \includegraphics[scale=0.85]\{graphics/capture83'''.png}
      \end{subfigure}
 \end{figure}
  \vspace{-4mm}
@@ -4055,22 +4055,22 @@ $\mbox{२९५}\frac{\mbox{५}}{\mbox{१३}}$~। ३००~।
 
 \begin{figure}[h!]
      \centering
-     \begin{subfigure}[b]{0.3\textwidth}
+     \begin{subfigure}[b]\{0.3\textwidth}
          \centering
           \captionsetup{labelformat=empty}
-         \includegraphics[scale=0.85]{graphics/capture84'.png}
+         \includegraphics[scale=0.85]\{graphics/capture84'.png}
      \end{subfigure}
      \hfill
-     \begin{subfigure}[b]{0.3\textwidth}
+     \begin{subfigure}[b]\{0.3\textwidth}
          \centering
         \captionsetup{labelformat=empty}
-         \includegraphics[scale=0.85]{graphics/capture84''.png}
+         \includegraphics[scale=0.85]\{graphics/capture84''.png}
      \end{subfigure}
      \hfill
-     \begin{subfigure}[b]{0.3\textwidth}
+     \begin{subfigure}[b]\{0.3\textwidth}
          \centering
        \captionsetup{labelformat=empty}
-         \includegraphics[scale=0.85]{graphics/capture84'''.png}
+         \includegraphics[scale=0.85]\{graphics/capture84'''.png}
      \end{subfigure}
 \end{figure}
 
@@ -4081,7 +4081,7 @@ $\mbox{२९५}\frac{\mbox{५}}{\mbox{१३}}$~। ३००~।
   \captionsetup{labelformat=empty}
  \caption{नवास्रम्}
 \vspace{-2mm}
-    \includegraphics[scale=0.85]{graphics/capture85.png}
+    \includegraphics[scale=0.85]\{graphics/capture85.png}
 \end{figure}
 \vspace{2mm}
 
@@ -4120,7 +4120,7 @@ $\mbox{२९५}\frac{\mbox{५}}{\mbox{१३}}$~। ३००~।
 \vspace{-2mm}
 
 \begin{center}
-    \includegraphics[scale=0.8]{graphics/capture86.png}
+    \includegraphics[scale=0.8]\{graphics/capture86.png}
 \end{center}
 \vspace{-4mm}
 
@@ -4169,7 +4169,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
     \centering
 %  \captionsetup{labelformat=empty}
  %\caption{नवास्त्रम्}
-    \includegraphics[scale=0.85]{graphics/capture87.png}
+    \includegraphics[scale=0.85]\{graphics/capture87.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4194,7 +4194,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.4]{graphics/capture87_1.png}
+    \includegraphics[scale=0.4]\{graphics/capture87_1.png}
 \end{figure}
 
 \textbf{अपि च~।}
@@ -4215,7 +4215,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
   \captionsetup{labelformat=empty}
 \caption{क्षेत्रदर्शनम्~।}
 \vspace{-2mm}
-    \includegraphics[scale=0.4]{graphics/capture87_2.png}
+    \includegraphics[scale=0.4]\{graphics/capture87_2.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4230,7 +4230,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
     \centering
 %  \captionsetup{labelformat=empty}
  %\caption{नवास्त्रम्}
-    \includegraphics[scale=0.85]{graphics/capture88.png}
+    \includegraphics[scale=0.85]\{graphics/capture88.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4239,7 +4239,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture89.png}
+    \includegraphics[scale=0.85]\{graphics/capture89.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4270,14 +4270,14 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
 न्यासः~। \\
 \vspace{-3mm}
 
-आ १ उ १ ग ५ं~। प्राग्वज्जातं मुखम् $\frac{\mbox{१}}{\mbox{२}}$ भूः $\frac{\mbox{९ं}}{\mbox{२}}$~। भूमुखयोरेकमृणं चेत् तदा '\hyperref[4.74]{ऋणगे वदने तु मिथो भुजं समाक्रम्य वर्धेते}' इत्यादिना श्रेढीक्षेत्रदर्शनम्~। फले च $\frac{\mbox{८१}}{\mbox{८}}$~। $\frac{\mbox{१}}{\mbox{८}}$~। अनयोरन्तरं गणितम् १०~। 
+आ १ उ १ ग ५ं~। प्राग्वज्जातं मुखम् $\frac{\mbox{१}}{\mbox{२}}$ भूः $\frac{\mbox{९ं}}{\mbox{२}}$~। भूमुखयोरेकमृणं चेत् तदा '\hyperref[4.74]\{ऋणगे वदने तु मिथो भुजं समाक्रम्य वर्धेते}' इत्यादिना श्रेढीक्षेत्रदर्शनम्~। फले च $\frac{\mbox{८१}}{\mbox{८}}$~। $\frac{\mbox{१}}{\mbox{८}}$~। अनयोरन्तरं गणितम् १०~। 
 \vspace{-2mm}
 
 \begin{figure}[h!]
     \centering
 %  \captionsetup{labelformat=empty}
  %\caption{नवास्त्रम्}
-    \includegraphics[scale=0.85]{graphics/capture90.png}
+    \includegraphics[scale=0.85]\{graphics/capture90.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4302,7 +4302,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
   \captionsetup{labelformat=empty}
  \caption{तद्दर्शनम्~।}
 \vspace{-2mm}
-    \includegraphics[scale=0.85]{graphics/capture91.png}
+    \includegraphics[scale=0.85]\{graphics/capture91.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4343,11 +4343,11 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
  
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture92.png}
+    \includegraphics[scale=0.85]\{graphics/capture92.png}
 
     \captionsetup{labelformat=empty}
  \caption{अथ त्रिसमक्षेत्रम्~।}
- \includegraphics[scale=0.85]{graphics/capture93.png}
+ \includegraphics[scale=0.85]\{graphics/capture93.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4360,7 +4360,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
      \captionsetup{labelformat=empty}
  \caption{अथ विषमक्षेत्रदर्शनम्~।}
 \vspace{-2mm}
-    \includegraphics[scale=0.85]{graphics/capture94.png}
+    \includegraphics[scale=0.85]\{graphics/capture94.png}
 \end{figure}
 \vspace{-1mm}
 
@@ -4375,7 +4375,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
     \centering
  %    \captionsetup{labelformat=empty}
  %\caption{अथ विषमक्षेत्रदर्शनम्~।}
-    \includegraphics[scale=0.85]{graphics/capture95.png}
+    \includegraphics[scale=0.85]\{graphics/capture95.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4399,7 +4399,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
     \centering
    %  \captionsetup{labelformat=empty}
 % \caption{अथ विषमक्षेत्रदर्शनम्~।}
-    \includegraphics[scale=0.85]{graphics/capture96.png}
+    \includegraphics[scale=0.85]\{graphics/capture96.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4410,7 +4410,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
     \captionsetup{labelformat=empty}
 \caption{चतुरस्रदर्शनम्~।}
 \vspace{-2mm}
-    \includegraphics[scale=0.85]{graphics/capture97.png}
+    \includegraphics[scale=0.85]\{graphics/capture97.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4440,7 +4440,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
     \centering
    %  \captionsetup{labelformat=empty}
 % \caption{अथ विषमक्षेत्रदर्शनम्~।}
-    \includegraphics[scale=0.9]{graphics/capture98.png}
+    \includegraphics[scale=0.9]\{graphics/capture98.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4490,7 +4490,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
     \vspace{-4mm}
     
 \begin{center}
-    \includegraphics[scale=0.85]{graphics/capture99.png}
+    \includegraphics[scale=0.85]\{graphics/capture99.png}
 \end{center}
     \vspace{-4mm}
 
@@ -4511,7 +4511,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
     \captionsetup{labelformat=empty} 
     \caption{क्षेत्रदर्शनम्~।}
 \vspace{-2mm}
-    \includegraphics[scale=0.85]{graphics/capture100.png}
+    \includegraphics[scale=0.85]\{graphics/capture100.png}
 \end{figure}
 \blfootnote{\hspace{-8mm} समकोणार्धादल्पं ततश्चास्य स्पर्शरेखा रूपाल्पा $\dfrac{\mbox{१}}{\mbox{इ}}$ मिता कल्पिता~। (\,अत्र इ $=$ स्य $\angle$ घ ग क $=$ कोस्प $\angle$ घ\,)~। 
 अतस्त्रिकोणमित्या ग अ क कोणस्य स्पर्शरेखाया उन्मितिद्वयम्~। 
@@ -4575,7 +4575,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
     \captionsetup{labelformat=empty} 
     \caption{क्षेत्रदर्शनम्~।}
 \vspace{-2mm}
-    \includegraphics[scale=0.85]{graphics/capture101.png}
+    \includegraphics[scale=0.85]\{graphics/capture101.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4670,7 +4670,7 @@ $\frac{\mbox{१}}{\mbox{२}}$ जातं मुखम्~। अथ पद\t
     \centering
    % \captionsetup{labelformat=empty} 
    % \caption{क्षेत्रदर्शनम्~।}
-    \includegraphics[scale=0.85]{graphics/capture102.png}
+    \includegraphics[scale=0.85]\{graphics/capture102.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4689,7 +4689,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
     \centering
    % \captionsetup{labelformat=empty} 
    % \caption{क्षेत्रदर्शनम्~।}
-    \includegraphics[scale=0.85]{graphics/capture103.png}
+    \includegraphics[scale=0.85]\{graphics/capture103.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4725,7 +4725,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
     \centering
 %  \captionsetup{labelformat=empty}
  %\caption{नवास्त्रम्}
-    \includegraphics[scale=0.85]{graphics/capture104.png}
+    \includegraphics[scale=0.85]\{graphics/capture104.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4736,7 +4736,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
     \centering
 %  \captionsetup{labelformat=empty}
  %\caption{नवास्त्रम्}
-    \includegraphics[scale=0.85]{graphics/capture105.png}
+    \includegraphics[scale=0.85]\{graphics/capture105.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -4786,7 +4786,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
     \centering
 %  \captionsetup{labelformat=empty}
  %\caption{नवास्त्रम्}
-    \includegraphics[scale=0.85]{graphics/capture106.png}
+    \includegraphics[scale=0.85]\{graphics/capture106.png}
 \end{figure}
 \vspace{-2mm}
  
@@ -4857,7 +4857,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
     \centering
 %  \captionsetup{labelformat=empty}
  %\caption{नवास्त्रम्}
-    \includegraphics[scale=0.85]{graphics/capture107.png}
+    \includegraphics[scale=0.85]\{graphics/capture107.png}
 \end{figure}
  \vspace{-2mm}
 
@@ -4867,10 +4867,10 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture108.png}
+    \includegraphics[scale=0.85]\{graphics/capture108.png}
       \captionsetup{labelformat=empty}
  \caption{क्षेत्रदर्शनम्~।}
- \includegraphics[scale=0.85]{graphics/capture109.png}
+ \includegraphics[scale=0.85]\{graphics/capture109.png}
 \end{figure}
  \vspace{-2mm}
 
@@ -4884,7 +4884,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
  \caption{क्षेत्रदर्शनम्~।}
  \vspace{-2mm}
 
- \includegraphics[scale=0.9]{graphics/capture110.png}
+ \includegraphics[scale=0.9]\{graphics/capture110.png}
 \end{figure}
  \vspace{-2mm}
 
@@ -4896,7 +4896,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
     \centering
 %  \captionsetup{labelformat=empty}
  %\caption{नवास्त्रम्}
-    \includegraphics[scale=0.9]{graphics/capture111.png}
+    \includegraphics[scale=0.9]\{graphics/capture111.png}
 \end{figure}
  \vspace{-2mm}
 
@@ -4909,7 +4909,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
  \caption{क्षेत्रदर्शनम्~।}
  \vspace{-2mm}
 
- \includegraphics[scale=0.8]{graphics/capture112.png}
+ \includegraphics[scale=0.8]\{graphics/capture112.png}
 \end{figure}
 
 \textbf{अथवा सूत्रम्~।} 
@@ -4935,7 +4935,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
 \hspace{6mm} द्वितीये कर्णः $=$ २\,भु.क $= \mbox{२} \times \mbox{४} \times \mbox{५} =$ ४०~। 
 \vspace{1mm}
 
-\hspace{2mm} '\hyperref[4.86]{असमानश्रुतिकोट्योः}' इत्यादिना समलम्बचतुर्भुजक्षेत्रे मुखम् $=$ ३२ $-$ ७ $=$ २५~। 
+\hspace{2mm} '\hyperref[4.86]\{असमानश्रुतिकोट्योः}' इत्यादिना समलम्बचतुर्भुजक्षेत्रे मुखम् $=$ ३२ $-$ ७ $=$ २५~। 
 \vspace{1mm}
 
 भूमिः $=$ ३२ $+$ ७ $=$ ३९~। 
@@ -4984,7 +4984,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture113.png}
+    \includegraphics[scale=0.85]\{graphics/capture113.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -5016,7 +5016,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
 \vspace{-4mm} 
 
 \begin{center}
-    \includegraphics[scale=0.8]{graphics/capture114.png}
+    \includegraphics[scale=0.8]\{graphics/capture114.png}
 \end{center}
 \vspace{-4mm} 
 
@@ -5087,7 +5087,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
 
 \begin{figure}[h!]
     \centering
-    \includegraphics[scale=0.85]{graphics/capture115.png}
+    \includegraphics[scale=0.85]\{graphics/capture115.png}
 \end{figure}
 \vspace{-4mm}
 
@@ -5170,7 +5170,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
     \centering
 %  \captionsetup{labelformat=empty}
  %\caption{नवास्त्रम्}
-    \includegraphics[scale=0.85]{graphics/capture116.png}
+    \includegraphics[scale=0.85]\{graphics/capture116.png}
 \end{figure}
 
 \newpage%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -5182,7 +5182,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
     \centering
  % \captionsetup{labelformat=empty}
  %\caption{}
-    \includegraphics[scale=0.85]{graphics/capture117.png}
+    \includegraphics[scale=0.85]\{graphics/capture117.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -5193,7 +5193,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
     \centering
 %  \captionsetup{labelformat=empty}
 % \caption{}
-    \includegraphics[scale=0.85]{graphics/capture118.png}
+    \includegraphics[scale=0.85]\{graphics/capture118.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -5214,7 +5214,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
 \end{quote}
 
 \newpage%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\blfootnote{\hspace{-9mm} वृत्तान्तर्गतचतुर्भुजे तु {\color{violet}रेखागणितषष्ठाध्यायेन "वृत्तान्तःस्थचतुर्बाहुक्षेत्रे श्रवणयोर्हतिः~। भुजप्रतिभुजाहत्योः समासेन समा भवेत्"} इत्यनेन '\hyperref[4.100]{प्रतिभुजभुजघातयुतिः श्रुत्योर्घातेन जायते तुल्या}' इत्युपपद्यते~। अथ विषमत्रिभुजवशेन द्विसमचतुर्भुजं यद्रचितं तत्र वदनमानं यदि य तदा 
+\blfootnote{\hspace{-9mm} वृत्तान्तर्गतचतुर्भुजे तु {\color{violet}रेखागणितषष्ठाध्यायेन "वृत्तान्तःस्थचतुर्बाहुक्षेत्रे श्रवणयोर्हतिः~। भुजप्रतिभुजाहत्योः समासेन समा भवेत्"} इत्यनेन '\hyperref[4.100]\{प्रतिभुजभुजघातयुतिः श्रुत्योर्घातेन जायते तुल्या}' इत्युपपद्यते~। अथ विषमत्रिभुजवशेन द्विसमचतुर्भुजं यद्रचितं तत्र वदनमानं यदि य तदा 
 \vspace{1mm}
 
 \hspace{10mm} य.भू $+$ ल$\mbox{भु}^{\text{२}} = \mbox{बृभु}^{\text{२}}$~।
@@ -5257,7 +5257,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
     \centering
 %  \captionsetup{labelformat=empty}
 % \caption{}
-    \includegraphics[scale=0.85]{graphics/capture119.png}
+    \includegraphics[scale=0.85]\{graphics/capture119.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -5272,7 +5272,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
 \vspace{-2mm}
 
 \begin{center}
-    \includegraphics[scale=0.85]{graphics/capture120.png}
+    \includegraphics[scale=0.85]\{graphics/capture120.png}
 \end{center}}लम्बहृदबधाघातो \\
 वृत्तस्पर्शी भवेदधोलम्बः~।\\
 अबधे मिथो भुजघ्न्यौ \\
@@ -5302,7 +5302,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
     \centering
 %  \captionsetup{labelformat=empty}
 % \caption{}
-    \includegraphics[scale=0.85]{graphics/capture121.png}
+    \includegraphics[scale=0.85]\{graphics/capture121.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -5422,7 +5422,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
     \centering
 %  \captionsetup{labelformat=empty}
  %\caption{नवास्त्रम्}
-    \includegraphics[scale=0.85]{graphics/capture122.png}
+    \includegraphics[scale=0.85]\{graphics/capture122.png}
 \end{figure}
 \vspace{-2mm}
 
@@ -5435,7 +5435,7 @@ $\frac{\mbox{११}}{\mbox{२}}$ आभ्यां जात्यम्~। 
     \centering
 %  \captionsetup{labelformat=empty}
  %\caption{नवास्त्रम्}
-    \includegraphics[scale=0.85]{graphics/capture123.png}
+    \includegraphics[scale=0.85]\{graphics/capture123.png}
 \end{figure}
 \newpage%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \setcounter{footnote}{0}
