@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>&#43;बीजगणितम् on ज्योतिषे विश्वासटिप्पन्यः</title>
+		<link>https://vishvAsa.github.io/jyotiSham/observation/history/hindu/prakIrNam/bhAskarAchAryaH/bIjagaNitam/</link>
+		<description>Recent content in &#43;बीजगणितम् on ज्योतिषे विश्वासटिप्पन्यः</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<atom:link href="https://vishvAsa.github.io/jyotiSham/observation/history/hindu/prakIrNam/bhAskarAchAryaH/bIjagaNitam/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>भास्करीय-बीजगणितम् (आङ्ग्लानुवादसहितम्)</title>
+				<link>https://vishvAsa.github.io/jyotiSham/observation/history/hindu/prakIrNam/bhAskarAchAryaH/bIjagaNitam/bIjagaNitam_en/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://vishvAsa.github.io/jyotiSham/observation/history/hindu/prakIrNam/bhAskarAchAryaH/bIjagaNitam/bIjagaNitam_en/</guid>
+				<description>&lt;p&gt;[[TODO: Proofread]]&lt;/p&gt;&#xA;&lt;p&gt;\documentclass[]{article}&#xA;\usepackage[text={4.65in,7.45in}, centering, includefoot]{geometry}&#xA;\usepackage{enumerate}&#xA;\usepackage{fancyhdr}&#xA;\pagestyle{fancy}&#xA;\renewcommand{\headrulewidth}{0pt}&#xA;\usepackage{afterpage}&#xA;\usepackage{multirow}&#xA;\usepackage{multicol}&#xA;\usepackage{graphicx}&#xA;\usepackage{amssymb}&#xA;\usepackage{longtable}&#xA;\usepackage{rotating} %to ratate a table horizontally&#xA;\usepackage{xcolor}   %for color links&#xA;\usepackage{hyperref}   % Package for hyperlinks&#xA;\hypersetup{&#xA;colorlinks,&#xA;citecolor=black,&#xA;filecolor=black,&#xA;linkcolor=blue,&#xA;urlcolor=black&#xA;}&#xA;\usepackage{polyglossia}&#xA;\setdefaultlanguage{english}&#xA;\setotherlanguage{sanskrit}&#xA;\newfontfamily\sanskritfont[Script=Devanagari]{Shobhika}&#xA;\newfontfamily\s[Script=Devanagari, Scale=0.87]{Shobhika}&#xA;\usepackage{fontspec}&#xA;\usepackage{fontspec,realscripts}&#xA;\usepackage{footnote}&#xA;\usepackage{amsmath}&#xA;\usepackage{wasysym} %for astronomical symbols. This should be placed after ams packages.&#xA;\usepackage{array}&lt;/p&gt;&#xA;&lt;p&gt;\date{}&lt;/p&gt;&#xA;&lt;p&gt;\XeTeXgenerateactualtext=1&lt;/p&gt;&#xA;&lt;p&gt;\begin{document}&#xA;\thispagestyle{empty}&#xA;\Large&lt;/p&gt;&#xA;&lt;p&gt;\begin{center}&#xA;\textbf{&#xA;\Huge&#x9;BHĀSKARĀCHĀRYA&amp;rsquo;S}\&#xA;\vspace{15pt}&#xA;\textbf{\Huge BĪJAGAṆITA}\&#xA;\vspace{15pt}&#xA;\textbf{\huge AND IT&amp;rsquo;S}\&#xA;\vspace{20pt}&#xA;\textbf{\Huge TRANSLATION}\&#xA;\vspace{100pt}&#xA;\textbf{PROF. S. K. ABHYANKAR}\&#xA;\vspace{220pt}&#xA;\textbf{BHASKARACHARYA PRATISHTHANA}\&#xA;\textbf{PUNE, INDIA}\&#xA;\end{center}&#xA;\newpage&#xA;%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%&#xA;\thispagestyle{empty}&#xA;\Large&#xA;{\textbf{To:} }&#xA;\vspace{10pt}&#xA;\begin{center}&#xA;\textbf{&#xA;BHASKARACHARYA PRATISHTHANA}\&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
