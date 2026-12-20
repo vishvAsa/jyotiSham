@@ -27,6 +27,11 @@ Saros is a period of exactly 223 synodic months (approximately 6585.3211 days at
 ## मासाः
 - द्वादश वा त्रयोदश वा संवत्सरस्य मासाः ।  – शतपथब्राह्मणे (२।२।३।२७)
 
-> **TODO: Pending details** — paid-LLM proofreading pending for:
-> - `parAbhava-shuddha-vAkya-panchAngam_ta.md` — paid Tamil proofread & table formatting pending; see file top.
-> Remove when the pending pass is completed; details in each file.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending for:
+
+- `parAbhava-shuddha-vAkya-panchAngam_ta.md` — paid Tamil proofread & table formatting pending; see file top.
+
+Remove when the pending pass is completed; details in each file.
+</details>

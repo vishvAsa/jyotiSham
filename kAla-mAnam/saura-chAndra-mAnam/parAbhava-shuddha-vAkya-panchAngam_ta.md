@@ -5,11 +5,15 @@ unicode_script = "tamil"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/parAbhava-varuSha-shuddha-vAkya-panchAngam_ta.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): contextual proofread (tamil); hyphenate only Sanskrit prose/ślokas; split/interleave into individual Upaniṣad/section pages where applicable.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): contextual proofread (tamil); hyphenate only Sanskrit prose/ślokas; split/interleave into individual Upaniṣad/section pages where applicable.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 -
 அசல் உ அ - நெ. மநோன்மணி விலாச கொ - லோ - பாரியாள்
